@@ -3,13 +3,15 @@
     python tools/mythen.py beelden   # maakt ontbrekende plaatjes met Gemini (kost geld)
     python tools/mythen.py bouw      # maakt verhalen/*.html en data/verhalen.json
     python tools/mythen.py alles     # allebei
+    python tools/mythen.py tel <slug>    # telt de tekens (credits) voor het luisterboek, zonder iets in te spreken
+    python tools/mythen.py audio <slug>  # spreekt het verhaal in met ElevenLabs (kost credits) en bouwt opnieuw
 
 Een verhaal staat in bron/<datum>-<slug>.md: kopregels (sleutel: waarde), dan een regel '---', dan de tekst in eenvoudige
 Markdown. Een regel [[figuur:zeus]] zet daar het portret van die figuur neer (uit data/figuren.json). Elk portret wordt
 maar één keer gemaakt en daarna in elk verhaal hergebruikt, zodat Zeus er overal hetzelfde uitziet.
 
 De Gemini-sleutel komt uit de omgevingsvariabele GEMINI_API_KEY, of uit geheim.env (GEMINI_API_KEY=...), of uit
-../dnd-dungeonmaster/instellingen.env. Alleen de standaardbibliotheek en Pillow zijn nodig.
+../dnd-dungeonmaster/instellingen.env; de ElevenLabs-sleutel (ELEVENLABS_API_KEY) op dezelfde plekken. Alleen de standaardbibliotheek en Pillow zijn nodig.
 """
 import base64
 import html
@@ -98,15 +100,15 @@ def figuren_in(verhaal: dict) -> list:
 
 # ---------------------------------------------------------------- Gemini
 
-def sleutel() -> str:
-    if os.environ.get("GEMINI_API_KEY"):
-        return os.environ["GEMINI_API_KEY"]
+def sleutel(naam: str = "GEMINI_API_KEY") -> str:
+    if os.environ.get(naam):
+        return os.environ[naam]
     for pad in (ROOT / "geheim.env", ROOT.parent / "dnd-dungeonmaster" / "instellingen.env"):
         if pad.is_file():
             for regel in pad.read_text(encoding="utf-8").splitlines():
-                if regel.startswith("GEMINI_API_KEY="):
-                    return regel.split("=", 1)[1].strip()
-    raise SystemExit("Geen Gemini-sleutel gevonden (GEMINI_API_KEY, geheim.env of de D&D-instellingen).")
+                if regel.startswith(naam + "="):
+                    return regel.split("=", 1)[1].strip().strip('"')
+    raise SystemExit(f"Geen sleutel {naam} gevonden (omgevingsvariabele, geheim.env of de D&D-instellingen).")
 
 
 def stijlvoorbeelden(soort: str) -> list:
@@ -247,15 +249,20 @@ def figuur_html(fid: str, alle: dict, pad_terug: str) -> str:
             f'<figcaption><strong>{html.escape(f["naam"])}</strong> · {html.escape(f["titel"])}</figcaption></figure>')
 
 
-def markdown(lijf: str, alle: dict, pad_terug: str) -> str:
+SPREKER = re.compile(r"\{([a-z0-9_-]+)\}\s*")  # {odin} vóór een citaat: wie het zegt (alleen voor het luisterboek)
+
+
+def blokken(lijf: str) -> list:
+    """De tekst als lijst van blokken: ("p", tekst), ("h2", tekst), ("ul", [regels]) of ("figuur", id).
+    De volgorde is ook de nummering die het luisterboek gebruikt om tijden aan alinea's te koppelen."""
     uit, alinea, lijst = [], [], []
 
     def sluit():
         if alinea:
-            uit.append(f"<p>{inline(' '.join(alinea))}</p>")
+            uit.append(("p", " ".join(alinea)))
             alinea.clear()
         if lijst:
-            uit.append("<ul>" + "".join(f"<li>{inline(i)}</li>" for i in lijst) + "</ul>")
+            uit.append(("ul", list(lijst)))
             lijst.clear()
 
     for regel in lijf.splitlines():
@@ -265,10 +272,10 @@ def markdown(lijf: str, alle: dict, pad_terug: str) -> str:
             sluit()
         elif m:
             sluit()
-            uit.append(figuur_html(m[1], alle, pad_terug))
+            uit.append(("figuur", m[1]))
         elif r.startswith("## "):
             sluit()
-            uit.append(f"<h2>{inline(r[3:])}</h2>")
+            uit.append(("h2", r[3:]))
         elif r.startswith("- "):
             if alinea:
                 sluit()
@@ -278,6 +285,20 @@ def markdown(lijf: str, alle: dict, pad_terug: str) -> str:
                 sluit()
             alinea.append(r)
     sluit()
+    return uit
+
+
+def markdown(lijf: str, alle: dict, pad_terug: str, tijden: dict = None) -> str:
+    tijden = tijden or {}
+    uit = []
+    for i, (soort, inhoud) in enumerate(blokken(lijf)):
+        t = f' data-t="{tijden[str(i)]}"' if str(i) in tijden else ""
+        if soort == "figuur":
+            uit.append(figuur_html(inhoud, alle, pad_terug))
+        elif soort == "ul":
+            uit.append("<ul>" + "".join(f"<li>{inline(SPREKER.sub('', x))}</li>" for x in inhoud) + "</ul>")
+        else:
+            uit.append(f"<{soort}{t}>{inline(SPREKER.sub('', inhoud))}</{soort}>")
     return "\n".join(x for x in uit if x)
 
 
@@ -290,7 +311,7 @@ def mooie_datum(iso: str) -> str:
 
 
 def leestijd(lijf: str) -> int:
-    return max(1, round(len(re.sub(r"\[\[.*?\]\]", "", lijf).split()) / 240))
+    return max(1, round(len(SPREKER.sub("", re.sub(r"\[\[.*?\]\]", "", lijf)).split()) / 240))
 
 
 PAGINA = """<!doctype html>
@@ -306,10 +327,10 @@ PAGINA = """<!doctype html>
 <meta property="og:description" content="{samenvatting}">
 {og_beeld}
 <meta name="theme-color" content="#171310">
-<link rel="stylesheet" href="../verhaal.css">
+<link rel="stylesheet" href="../verhaal.css?v=4">
 </head>
 <body>
-<nav class="terug"><a href="../">← Alle mythen</a></nav>
+<nav class="terug"><a href="../">← Alle mythen</a>{luisterknop}</nav>
 <article>
 <header>
 <p class="mythologie">{mythologie} · <time datetime="{datum}">{mooie_datum}</time> · {leestijd} min lezen</p>
@@ -320,6 +341,7 @@ PAGINA = """<!doctype html>
 {lijf}
 </article>
 <footer class="voet"><a href="../">Mythen</a> · een verhaal per dag</footer>
+{speler}
 </body>
 </html>
 """
@@ -335,7 +357,16 @@ def bouw() -> None:
                  f'width="1400" height="788"></figure>') if scene_pad.is_file() else ""
         og = (f'<meta property="og:image" content="{SITE}beelden/scenes/{v["slug"]}.jpg">'
               if scene_pad.is_file() else "")
-        lijf = markdown(v["lijf"], alle, "../")
+        geluid = lees_tijden(v["slug"])
+        lijf = markdown(v["lijf"], alle, "../", geluid["tijden"] if geluid else None)
+        luisterknop = speler = ""
+        if geluid:
+            minuten = max(1, round(geluid["duur"] / 60))
+            luisterknop = (f'<button class="luister" id="luister" type="button">'
+                           f'<span class="luister-icoon" aria-hidden="true">▶</span> Luister · {minuten} min</button>')
+            speler = SPELER.format(slug=v["slug"], titel=html.escape(v["titel"]), mythologie=html.escape(v["mythologie"]),
+                                   beeld=f"../beelden/scenes/{v['slug']}.jpg" if scene_pad.is_file() else "",
+                                   duur=geluid["duur"], v=geluid.get("versie", 1))
         if scene:  # na het verhaal nog een keer het openingsbeeld, om rustig te bekijken
             slot = scene.replace('class="scene"', 'class="scene slot"', 1)
             lijf = (lijf.replace("<h2>Achtergrond</h2>", slot + "\n<h2>Achtergrond</h2>", 1)
@@ -344,11 +375,11 @@ def bouw() -> None:
         pagina = PAGINA.format(titel=html.escape(v["titel"]), ondertitel=html.escape(v.get("ondertitel", "")),
                                samenvatting=html.escape(v.get("samenvatting", "")), mythologie=html.escape(v["mythologie"]),
                                datum=v["datum"], mooie_datum=mooie_datum(v["datum"]), leestijd=lees, scene=scene,
-                               og_beeld=og, lijf=lijf)
+                               og_beeld=og, lijf=lijf, luisterknop=luisterknop, speler=speler)
         (VERHALEN / f"{v['slug']}.html").write_text(pagina, encoding="utf-8")
         index.append({"slug": v["slug"], "titel": v["titel"], "ondertitel": v.get("ondertitel", ""),
                       "mythologie": v["mythologie"], "datum": v["datum"], "samenvatting": v.get("samenvatting", ""),
-                      "leestijd": lees, "beeld": f"beelden/scenes/{v['slug']}.jpg" if scene_pad.is_file() else "",
+                      "leestijd": lees, "luistertijd": max(1, round(geluid["duur"] / 60)) if geluid else 0, "beeld": f"beelden/scenes/{v['slug']}.jpg" if scene_pad.is_file() else "",
                       "figuren": [f for f in figuren_in(v) if (FIGUURBEELDEN / f"{f}.jpg").is_file()]})
     INDEX.write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"  {len(index)} verhaal/verhalen gebouwd")
@@ -381,8 +412,234 @@ def controleer_pantheons() -> None:
             print(f"  · pantheon {myth}: '{n}' heeft nu een portret; de tekst in pantheons.json kan weg")
 
 
+# ---------------------------------------------------------------- luisterboek (ElevenLabs)
+#
+# Een verhaal wordt één keer ingesproken en als audio/<slug>.mp3 op de site gezet; luisteren kost daarna niets meer.
+# De verteller leest alles, behalve citaten die in de bron een spreker hebben: {odin} 'Wie ben jij?' zei hij.
+# Een {id} vooraan in een alinea geldt voor alle citaten in die alinea; staat er geen citaat in, dan spreekt die
+# figuur de hele alinea. Elk stukje komt in audio-cache/ (niet in git), zodat opnieuw bouwen geen credits kost.
+
+AUDIO = ROOT / "audio"
+AUDIOCACHE = ROOT / "audio-cache"
+STEMMEN = DATA / "stemmen.json"
+EL_API = os.environ.get("ELEVENLABS_BASE_URL", "https://api.elevenlabs.io")
+FORMAAT = "mp3_44100_64"
+CITAAT = re.compile(r"(?<![\w'])'(?!s\s|t\s|n\s)(.+?)'(?![\w])")
+STILTE = {"zin": 0.15, "alinea": 0.55, "kop_voor": 0.8, "kop_na": 0.7}
+
+SPELER = """<div class="speler" id="speler" hidden data-slug="{slug}" data-titel="{titel}" data-mythologie="{mythologie}" data-beeld="{beeld}" data-duur="{duur}">
+<button class="sp-knop sp-sprong" id="sp-terug" type="button" aria-label="15 seconden terug">−15</button>
+<button class="sp-knop sp-speel" id="sp-speel" type="button" aria-label="Afspelen">▶</button>
+<button class="sp-knop sp-sprong" id="sp-vooruit" type="button" aria-label="30 seconden vooruit">+30</button>
+<div class="sp-balk"><input type="range" id="sp-plek" min="0" max="{duur}" step="1" value="0" aria-label="Plek in het verhaal"><span class="sp-tijd" id="sp-tijd">0:00</span></div>
+<audio id="sp-audio" src="../audio/{slug}.mp3?v={v}" preload="metadata"></audio>
+</div>
+<script src="../luister.js?v=1"></script>"""
+
+
+def lees_tijden(slug: str):
+    pad = AUDIO / f"{slug}.json"
+    return json.loads(pad.read_text(encoding="utf-8")) if pad.is_file() and (AUDIO / f"{slug}.mp3").is_file() else None
+
+
+def spraaktekst(tekst: str) -> str:
+    """Wat er hardop gelezen wordt: zonder opmaak, links en sprekers."""
+    t = SPREKER.sub("", tekst)
+    t = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t)
+    t = t.replace("**", "").replace("*", "")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def onderdelen(tekst: str) -> list:
+    """Splitst een alinea in [(stem, tekst)]: verteller voor de vertelling, figuren voor hun eigen citaten."""
+    m = SPREKER.match(tekst)
+    standaard = m[1] if m else None
+    if standaard and not CITAAT.search(tekst):
+        return [(standaard, spraaktekst(tekst))]
+    stukken, pos, spreker = [], 0, standaard
+    for c in CITAAT.finditer(tekst):
+        voor = tekst[pos:c.start()]
+        tags = SPREKER.findall(voor)
+        if tags:
+            spreker = tags[-1]
+        if spreker:
+            stukken.append(("verteller", voor))
+            stukken.append((spreker, c[1].strip()))
+            pos = c.end()
+    stukken.append(("verteller", tekst[pos:]))
+    # 'Ik heet Vegtam,' zei Odin. → het citaat is af, dus een punt; 'Wie van de Asen,' zei ze, 'wil...' → loopt door
+    for n in range(len(stukken) - 1):
+        stem, s = stukken[n]
+        if stem != "verteller" and s.endswith(",") and not stukken[n + 1][1].strip().endswith(","):
+            stukken[n] = (stem, s[:-1] + ".")
+    uit = []
+    for stem, s in stukken:
+        s = spraaktekst(s).lstrip(",;: ").strip()
+        if not re.search(r"\w", s):
+            continue
+        if uit and uit[-1][0] == stem:
+            uit[-1] = (stem, uit[-1][1] + " " + s)
+        else:
+            uit.append((stem, s))
+    return uit
+
+
+def luisterscript(v: dict) -> list:
+    """[(blokindex of None, soort, [(stem, tekst)])] van titel tot vóór de Achtergrond."""
+    script = [(None, "kop", [("verteller", f"{v['titel']}. {v.get('ondertitel', '')}".strip())])]
+    for i, (soort, inhoud) in enumerate(blokken(v["lijf"])):
+        if soort == "h2" and inhoud.strip().lower() in ("achtergrond", "bronnen"):
+            break
+        if soort == "h2":
+            script.append((i, "kop", [("verteller", spraaktekst(inhoud))]))
+        elif soort == "p":
+            script.append((i, "alinea", onderdelen(inhoud)))
+        elif soort == "ul":
+            script.append((i, "alinea", [("verteller", spraaktekst(" ".join(inhoud)))]))
+    return script
+
+
+def mp3_frames(data: bytes):
+    """Losse MPEG-audioframes (zonder ID3- en Xing/Info-kop), met samplerate en samples per frame."""
+    i = 0
+    if data[:3] == b"ID3":
+        i = 10 + ((data[6] & 127) << 21 | (data[7] & 127) << 14 | (data[8] & 127) << 7 | (data[9] & 127))
+    frames, sr, per = [], 44100, 1152
+    while i + 4 <= len(data):
+        b1, b2, b3 = data[i + 1], data[i + 2], data[i + 3]
+        if data[i] != 0xFF or (b1 & 0xE0) != 0xE0:
+            i += 1
+            continue
+        versie, laag, br_i, sr_i, pad = (b1 >> 3) & 3, (b1 >> 1) & 3, b2 >> 4, (b2 >> 2) & 3, (b2 >> 1) & 1
+        if laag != 1 or br_i in (0, 15) or sr_i == 3 or versie == 1:
+            i += 1
+            continue
+        if versie == 3:  # MPEG-1
+            br = (0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320)[br_i]
+            sr, per = (44100, 48000, 32000)[sr_i], 1152
+            lengte = 144 * br * 1000 // sr + pad
+        else:  # MPEG-2 / 2.5
+            br = (0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160)[br_i]
+            sr, per = (22050, 24000, 16000)[sr_i] // (1 if versie == 2 else 2), 576
+            lengte = 72 * br * 1000 // sr + pad
+        frame = data[i:i + lengte]
+        if b"Xing" not in frame[:64] and b"Info" not in frame[:64]:
+            frames.append(frame)
+        i += lengte
+    return frames, sr, per
+
+
+def stilte(voorbeeld: bytes, seconden: float, sr: int, per: int) -> list:
+    """Stille frames: dezelfde kop als een echt frame (zonder padding), de rest nullen."""
+    kop = bytes([voorbeeld[0], voorbeeld[1], voorbeeld[2] & 0xFD, voorbeeld[3]])
+    lengte = len(voorbeeld) - ((voorbeeld[2] >> 1) & 1)
+    return [kop + bytes(lengte - 4)] * max(0, round(seconden * sr / per))
+
+
+def stemmen() -> dict:
+    return json.loads(STEMMEN.read_text(encoding="utf-8"))
+
+
+def stukje_pad(stem: dict, model: str, tekst: str) -> Path:
+    import hashlib
+    sleutel_ = json.dumps([model, FORMAAT, stem["voice_id"], stem.get("toon", ""), tekst], ensure_ascii=False)
+    return AUDIOCACHE / f"{hashlib.sha1(sleutel_.encode('utf-8')).hexdigest()}.mp3"
+
+
+def spreek(stem: dict, model: str, tekst: str, api_sleutel: str) -> bytes:
+    pad = stukje_pad(stem, model, tekst)
+    if pad.is_file():
+        return pad.read_bytes()
+    toon = stem.get("toon", "").strip()
+    body = {"text": f"{toon} {tekst}".strip() if toon and model in ("eleven_v3", "eleven_v4") else tekst,
+            "model_id": model, "language_code": "nl"}
+    if stem.get("instellingen"):
+        body["voice_settings"] = stem["instellingen"]
+    url = f"{EL_API}/v1/text-to-speech/{stem['voice_id']}?output_format={FORMAAT}"
+    for poging in range(5):
+        req = urllib.request.Request(url, data=json.dumps(body).encode("utf-8"), method="POST",
+                                     headers={"xi-api-key": api_sleutel, "Content-Type": "application/json",
+                                              "Accept": "audio/mpeg"})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                data = r.read()
+            break
+        except urllib.error.HTTPError as e:
+            fout = e.read()[:400].decode("utf-8", "replace")
+            if e.code in (429, 500, 502, 503, 504) and poging < 4:
+                import time
+                time.sleep(4 * (poging + 1))
+                continue
+            raise SystemExit(f"ElevenLabs gaf fout {e.code} voor stem {stem.get('naam')}: {fout}")
+    AUDIOCACHE.mkdir(exist_ok=True)
+    pad.write_bytes(data)
+    return data
+
+
+def maak_audio(slug: str, alleen_tellen: bool = False) -> None:
+    verhaal = next((v for v in alle_verhalen() if v["slug"] == slug), None)
+    if not verhaal:
+        raise SystemExit(f"Geen verhaal met slug '{slug}'")
+    cast = stemmen()
+    model = cast.get("model", "eleven_v4")
+    script = luisterscript(verhaal)
+    nodig = {s for _, _, delen in script for s, _ in delen}
+    ontbreekt = sorted(nodig - set(cast["stemmen"]))
+    if ontbreekt:
+        raise SystemExit(f"Geen stem in data/stemmen.json voor: {', '.join(ontbreekt)}")
+    per_stem, totaal, nieuw = {}, 0, 0
+    for _, _, delen in script:
+        for s, t in delen:
+            per_stem[s] = per_stem.get(s, 0) + len(t)
+            totaal += len(t)
+            if not stukje_pad(cast["stemmen"][s], model, t).is_file():
+                nieuw += len(t)
+    print(f"  {verhaal['titel']}: {totaal} tekens, waarvan {nieuw} nog niet ingesproken (ongeveer {nieuw} credits met {model})")
+    for s, n in sorted(per_stem.items(), key=lambda x: -x[1]):
+        print(f"    {s:<12} {cast['stemmen'][s].get('naam', ''):<10} {n:>6} tekens")
+    if alleen_tellen:
+        return
+    api_sleutel = sleutel("ELEVENLABS_API_KEY")
+    alle_frames, tijden, tijd, sr, per, voorbeeld = [], {}, 0.0, 44100, 1152, None
+
+    def voeg_toe(frames):
+        nonlocal tijd
+        alle_frames.extend(frames)
+        tijd += len(frames) * per / sr
+
+    for n, (blok, soort, delen) in enumerate(script):
+        if soort == "kop" and n and voorbeeld:
+            voeg_toe(stilte(voorbeeld, STILTE["kop_voor"], sr, per))
+        if blok is not None:
+            tijden[str(blok)] = round(tijd, 2)
+        for k, (s, t) in enumerate(delen):
+            print(f"    [{n + 1}/{len(script)}] {s}: {t[:60]}")
+            frames, sr, per = mp3_frames(spreek(cast["stemmen"][s], model, t, api_sleutel))
+            if not frames:
+                continue
+            voorbeeld = voorbeeld or frames[0]
+            if k:
+                voeg_toe(stilte(voorbeeld, STILTE["zin"], sr, per))
+            voeg_toe(frames)
+        if voorbeeld:
+            voeg_toe(stilte(voorbeeld, STILTE["kop_na"] if soort == "kop" else STILTE["alinea"], sr, per))
+    AUDIO.mkdir(exist_ok=True)
+    (AUDIO / f"{slug}.mp3").write_bytes(b"".join(alle_frames))
+    oud = lees_tijden(slug) or {}
+    (AUDIO / f"{slug}.json").write_text(json.dumps({"duur": round(tijd, 1), "versie": oud.get("versie", 0) + 1,
+                                                    "model": model, "tijden": tijden}, indent=1), encoding="utf-8")
+    print(f"  audio/{slug}.mp3: {tijd / 60:.1f} minuten, {len(b''.join(alle_frames)) / 1e6:.1f} MB")
+
+
 if __name__ == "__main__":
     actie = sys.argv[1] if len(sys.argv) > 1 else "alles"
+    if actie in ("audio", "tel"):
+        if len(sys.argv) < 3:
+            raise SystemExit("Gebruik: python tools/mythen.py audio <slug>   (of 'tel <slug>' om alleen te tellen)")
+        maak_audio(sys.argv[2], alleen_tellen=actie == "tel")
+        if actie == "audio":
+            bouw()
+        raise SystemExit(0)
     if actie in ("beelden", "alles"):
         maak_beelden(sys.argv[2] if len(sys.argv) > 2 else "")
     if actie in ("bouw", "alles"):

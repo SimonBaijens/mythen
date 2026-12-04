@@ -37,3 +37,24 @@ figcaption strong { color: var(--tekst); }
 ul { padding-left: 1.2em; } li { margin-bottom: .5em; font-size: .95rem; }
 .voet { text-align: center; padding: 24px 16px 48px; color: var(--zacht); font: .85rem -apple-system, "Segoe UI", sans-serif; }
 .voet a { color: var(--goud); text-decoration: none; }
+
+/* Luisterboek: knop in de bovenbalk, speler onderaan, de alinea die nu voorgelezen wordt licht op. */
+.terug { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.luister { border: 1px solid var(--goud); background: transparent; color: var(--goud); border-radius: 999px;
+  padding: 5px 13px; font: 600 .85rem/1.2 -apple-system, "Segoe UI", sans-serif; cursor: pointer; white-space: nowrap; }
+.luister:active { background: color-mix(in srgb, var(--goud) 15%, transparent); }
+.luister-icoon { font-size: .75em; margin-right: 2px; }
+.speler { position: fixed; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; align-items: center; gap: 8px;
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--papier) 94%, transparent);
+  backdrop-filter: blur(10px); border-top: 1px solid var(--lijn); font: 600 .85rem/1 -apple-system, "Segoe UI", sans-serif; }
+.speler[hidden] { display: none; }
+.sp-knop { flex: none; border: 0; background: transparent; color: var(--tekst); cursor: pointer; font: inherit; padding: 8px 6px; }
+.sp-speel { width: 44px; height: 44px; border-radius: 50%; background: var(--goud); color: var(--papier); font-size: 1rem; }
+.sp-sprong { color: var(--zacht); }
+.sp-balk { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.sp-balk input { width: 100%; accent-color: var(--goud); margin: 0; }
+.sp-tijd { color: var(--zacht); font-weight: 500; font-variant-numeric: tabular-nums; }
+body.luistert { padding-bottom: 90px; }
+body.luistert article [data-t] { cursor: pointer; }
+article .nu { background: color-mix(in srgb, var(--goud) 13%, transparent); border-radius: 6px;
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--goud) 13%, transparent); transition: background .4s; }

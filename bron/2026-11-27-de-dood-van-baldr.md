@@ -35,31 +35,31 @@ Onderweg kwam hij een hond tegen, die uit het dodenrijk kwam. De hond had bloed 
 
 Aan de oostkant van dat huis wist Odin een graf te liggen. Daar lag een *völva* begraven, een zieneres, een vrouw die de toekomst kon zien. Ze was al heel lang dood. Odin steeg af. Hij sprak toverwoorden over het graf, oude en machtige spreuken, tot de dode vrouw niet anders kon dan opstaan. Ze rees op uit de grond, grijs en koud, en ze sprak.
 
-'Wie is die man die ik niet ken,' zei ze, 'die me deze moeizame weg heeft laten gaan? Er is sneeuw op me gevallen, en regen heeft me geslagen, en dauw heeft me nat gemaakt. Ik was al lang dood.'
+{zieneres} 'Wie is die man die ik niet ken,' zei ze, 'die me deze moeizame weg heeft laten gaan? Er is sneeuw op me gevallen, en regen heeft me geslagen, en dauw heeft me nat gemaakt. Ik was al lang dood.'
 
-'Ik heet Vegtam,' zei Odin. Dat betekent Zwerver. Hij zei niet wie hij was, want een zieneres uit het geslacht van de reuzen zou een god nooit iets vertellen. 'Ik ben de zoon van Valtam. Vertel jij me over de onderwereld, dan vertel ik jou over de wereld boven. Voor wie zijn die banken hier bekleed met ringen, en de verhogingen versierd met goud?'
+{odin} 'Ik heet Vegtam,' zei Odin. Dat betekent Zwerver. Hij zei niet wie hij was, want een zieneres uit het geslacht van de reuzen zou een god nooit iets vertellen. 'Ik ben de zoon van Valtam. Vertel jij me over de onderwereld, dan vertel ik jou over de wereld boven. Voor wie zijn die banken hier bekleed met ringen, en de verhogingen versierd met goud?'
 
 Want overal in het huis van Hel zag hij het: er werd een feest voorbereid. Er werd een gast verwacht.
 
-'Hier wordt voor Baldr de mede gebrouwen,' zei de zieneres. 'De heldere drank, met een schild erover. En de goden zijn hun hoop kwijt. Ik heb gesproken tegen mijn zin. Nu wil ik zwijgen.'
+{zieneres} 'Hier wordt voor Baldr de mede gebrouwen,' zei de zieneres. 'De heldere drank, met een schild erover. En de goden zijn hun hoop kwijt. Ik heb gesproken tegen mijn zin. Nu wil ik zwijgen.'
 
-'Zieneres, zwijg niet,' zei Odin. 'Ik wil alles weten. Wie zal Baldr doden?'
+{odin} 'Zieneres, zwijg niet,' zei Odin. 'Ik wil alles weten. Wie zal Baldr doden?'
 
-'Hödr draagt de beroemde tak daarheen,' zei ze. 'Hij zal Baldr doden, en de zoon van Odin van het leven beroven. Ik heb gesproken tegen mijn zin. Nu wil ik zwijgen.'
+{zieneres} 'Hödr draagt de beroemde tak daarheen,' zei ze. 'Hij zal Baldr doden, en de zoon van Odin van het leven beroven. Ik heb gesproken tegen mijn zin. Nu wil ik zwijgen.'
 
 Hödr. Dat was de broer van Baldr, die blind was.
 
-'Zieneres, zwijg niet. Wie zal hem wreken?'
+{odin} 'Zieneres, zwijg niet. Wie zal hem wreken?'
 
-'Rind zal in het westen een zoon baren, Vali. Als hij één nacht oud is, zal hij vechten. Hij zal zijn handen niet wassen en zijn haar niet kammen, voordat hij de moordenaar van Baldr op de brandstapel heeft gebracht. Ik heb gesproken tegen mijn zin. Nu wil ik zwijgen.'
+{zieneres} 'Rind zal in het westen een zoon baren, Vali. Als hij één nacht oud is, zal hij vechten. Hij zal zijn handen niet wassen en zijn haar niet kammen, voordat hij de moordenaar van Baldr op de brandstapel heeft gebracht. Ik heb gesproken tegen mijn zin. Nu wil ik zwijgen.'
 
 Odin stelde nog een vraag, een vreemde vraag over meisjes die zouden huilen, en aan die vraag herkende de zieneres hem.
 
-'Jij bent Vegtam niet,' zei ze. 'Jij bent Odin, de oude tovenaar.'
+{zieneres} 'Jij bent Vegtam niet,' zei ze. 'Jij bent Odin, de oude tovenaar.'
 
-'En jij bent geen zieneres,' zei Odin, 'en ook niet wijs. Jij bent de moeder van drie reuzen.'
+{odin} 'En jij bent geen zieneres,' zei Odin, 'en ook niet wijs. Jij bent de moeder van drie reuzen.'
 
-'Rijd naar huis, Odin,' zei de dode vrouw, 'en wees maar trots. Niemand zal me meer komen opzoeken, tot Loki loskomt uit zijn boeien en het einde van de goden komt.'
+{zieneres} 'Rijd naar huis, Odin,' zei de dode vrouw, 'en wees maar trots. Niemand zal me meer komen opzoeken, tot Loki loskomt uit zijn boeien en het einde van de goden komt.'
 
 En ze zonk terug in haar graf.
 
@@ -91,15 +91,15 @@ Het beviel Loki niet dat Baldr nergens pijn van had.
 
 Hij ging naar Fensalir, naar Frigg. Maar hij ging niet als Loki. Hij veranderde zichzelf in een vrouw, een oude vrouw die toevallig langskwam.
 
-'Weet jij wat de Asen daar op het Thing aan het doen zijn?' vroeg Frigg.
+{frigg} 'Weet jij wat de Asen daar op het Thing aan het doen zijn?' vroeg Frigg.
 
-'Ze schieten allemaal op Baldr,' zei de vrouw. 'En hij krijgt geen schrammetje.'
+{loki-vermomd} 'Ze schieten allemaal op Baldr,' zei de vrouw. 'En hij krijgt geen schrammetje.'
 
-'Wapens en bomen kunnen Baldr niets doen,' zei Frigg trots. 'Ik heb ze allemaal laten zweren.'
+{frigg} 'Wapens en bomen kunnen Baldr niets doen,' zei Frigg trots. 'Ik heb ze allemaal laten zweren.'
 
-'Hebben alle dingen gezworen om Baldr te sparen?' vroeg de vrouw.
+{loki-vermomd} 'Hebben alle dingen gezworen om Baldr te sparen?' vroeg de vrouw.
 
-Frigg glimlachte. 'Er groeit één scheutje,' zei ze, 'helemaal alleen, ten westen van het Walhalla. Het heet maretak. Dat vond ik te jong om een eed van te vragen.'
+{frigg} Frigg glimlachte. 'Er groeit één scheutje,' zei ze, 'helemaal alleen, ten westen van het Walhalla. Het heet maretak. Dat vond ik te jong om een eed van te vragen.'
 
 De vrouw liep weg.
 
@@ -113,11 +113,11 @@ Maar buiten de kring stond iemand alleen. Dat was Hödr, de broer van Baldr. Hij
 
 Loki ging naast hem staan.
 
-'Waarom schiet jij niet op Baldr?' vroeg hij.
+{loki} 'Waarom schiet jij niet op Baldr?' vroeg hij.
 
-'Omdat ik niet zie waar Baldr staat,' zei Hödr. 'En ook omdat ik geen wapen heb.'
+{hodr} 'Omdat ik niet zie waar Baldr staat,' zei Hödr. 'En ook omdat ik geen wapen heb.'
 
-'Doe toch mee,' zei Loki vriendelijk. 'Doe zoals de anderen, en bewijs Baldr ook eer. Ik zal je wijzen waar hij staat. Schiet met dit takje.'
+{loki} 'Doe toch mee,' zei Loki vriendelijk. 'Doe zoals de anderen, en bewijs Baldr ook eer. Ik zal je wijzen waar hij staat. Schiet met dit takje.'
 
 Hij gaf Hödr de maretak in zijn hand. Hij zette hem in de goede richting. Hij wees.
 
@@ -137,7 +137,7 @@ Odin had het meest verdriet van allemaal. Want hij begreep het best hoe groot he
 
 Toen de goden weer een beetje tot zichzelf kwamen, sprak Frigg.
 
-'Wie van de Asen,' zei ze, 'wil al mijn liefde en mijn gunst voor zichzelf hebben? Die moet de weg naar Hel rijden en zien of hij Baldr kan vinden. Hij moet Hel een losprijs aanbieden, als zij Baldr naar huis wil laten gaan, naar Asgard.'
+{frigg} 'Wie van de Asen,' zei ze, 'wil al mijn liefde en mijn gunst voor zichzelf hebben? Die moet de weg naar Hel rijden en zien of hij Baldr kan vinden. Hij moet Hel een losprijs aanbieden, als zij Baldr naar huis wil laten gaan, naar Asgard.'
 
 [[figuur:hermod]]
 
@@ -175,11 +175,11 @@ Hermod reed intussen naar beneden. Negen nachten reed hij door donkere dalen, zo
 
 Toen kwam hij bij de rivier Gjöll, de grens van het dodenrijk. Er lag een brug over, overdekt met glanzend goud. En op de brug stond een meisje dat Modgud heette. Zij bewaakte de brug.
 
-'Wie ben jij, en uit welk geslacht kom je?' vroeg ze. 'Gisteren reden er vijf scharen dode mannen over deze brug. Maar onder jou alleen dreunt de brug net zo hard als onder hen allemaal. En je hebt niet de kleur van de doden. Waarom rijd jij hier op de weg naar Hel?'
+{modgud} 'Wie ben jij, en uit welk geslacht kom je?' vroeg ze. 'Gisteren reden er vijf scharen dode mannen over deze brug. Maar onder jou alleen dreunt de brug net zo hard als onder hen allemaal. En je hebt niet de kleur van de doden. Waarom rijd jij hier op de weg naar Hel?'
 
-'Ik moet naar Hel rijden om Baldr te zoeken,' zei Hermod. 'Heb jij Baldr misschien gezien op de weg naar Hel?'
+{hermod} 'Ik moet naar Hel rijden om Baldr te zoeken,' zei Hermod. 'Heb jij Baldr misschien gezien op de weg naar Hel?'
 
-'Baldr is over de brug van Gjöll gereden,' zei Modgud. 'Naar beneden en naar het noorden ligt de weg naar Hel.'
+{modgud} 'Baldr is over de brug van Gjöll gereden,' zei Modgud. 'Naar beneden en naar het noorden ligt de weg naar Hel.'
 
 Hermod reed verder, naar beneden en naar het noorden, tot hij bij de poort van Hel kwam. De poort was dicht. Hij steeg af, trok de singels van zijn zadel strak, ging weer zitten en gaf Sleipnir de sporen. En het paard sprong zo hoog over de poort dat het hem nergens raakte.
 
@@ -197,7 +197,7 @@ De meesteres van dat huis was Hel. Ze was de dochter van Loki en een reuzin, en 
 
 Hel dacht na.
 
-'Dan zullen we het op deze manier op de proef stellen,' zei ze, 'of Baldr echt zo door iedereen geliefd is als ze zeggen. Als alle dingen in de wereld, levend en dood, om hem huilen, dan mag hij teruggaan naar de Asen. Maar hij blijft bij Hel als er ook maar één is die weigert, die niet wil huilen.'
+{hel} 'Dan zullen we het op deze manier op de proef stellen,' zei ze, 'of Baldr echt zo door iedereen geliefd is als ze zeggen. Als alle dingen in de wereld, levend en dood, om hem huilen, dan mag hij teruggaan naar de Asen. Maar hij blijft bij Hel als er ook maar één is die weigert, die niet wil huilen.'
 
 Hermod stond op. Baldr liep met hem mee naar buiten. Hij gaf hem de ring Draupnir, die met hem was verbrand, en zei: geef die aan Odin, als herinnering. Nanna gaf hem een linnen hemd mee voor Frigg, en nog meer geschenken, en een gouden ring voor Fulla, de dienares van Frigg.
 
@@ -217,7 +217,7 @@ Maar onderweg, in een grot, zat een reuzin. Ze zei dat ze Thökk heette. De bode
 
 Ze gaf antwoord in een kort, hard rijmpje:
 
-*Thökk huilt*
+{loki-vermomd} *Thökk huilt*
 *met droge tranen*
 *om Baldrs begrafenis.*
 *Levend of dood, ik had niets aan hem.*

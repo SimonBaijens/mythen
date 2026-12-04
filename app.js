@@ -53,7 +53,7 @@ function toonVerhalen() {
     <a class="kaart ${i === 0 ? "nieuw" : ""}" href="verhalen/${esc(v.slug)}.html">
       <div class="beeld" style="${v.beeld ? `background-image:url('${esc(v.beeld)}')` : ""}">${i === 0 ? `<span class="label">Nieuwste</span>` : ""}</div>
       <div class="tekst">
-        <p class="meta">${esc(v.mythologie)} · ${datum(v.datum)} · ${v.leestijd} min</p>
+        <p class="meta">${esc(v.mythologie)} · ${datum(v.datum)} · ${v.leestijd} min${v.luistertijd ? " · ▶ luisterboek" : ""}</p>
         <h2>${esc(v.titel)}</h2>
         ${v.ondertitel ? `<p class="ondertitel">${esc(v.ondertitel)}</p>` : ""}
         ${i === 0 && v.samenvatting ? `<p class="samenvatting">${esc(v.samenvatting)}</p>` : ""}

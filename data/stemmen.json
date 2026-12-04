@@ -1,0 +1,16 @@
+{
+ "model": "eleven_v4",
+ "uitleg": "Vaste stemmen per figuur (ElevenLabs voice_id), zodat Odin in elk verhaal hetzelfde klinkt. 'toon' gaat als audiotag mee voor eleven_v3/v4.",
+ "stemmen": {
+  "verteller": {"naam": "Tonny", "voice_id": "nnCnl6QH9wLBf50FTj4j", "toon": ""},
+  "odin": {"naam": "Yme", "voice_id": "lyMhRNSScIYS9YRQitfK", "toon": "[deep voice]"},
+  "frigg": {"naam": "Marleen", "voice_id": "KhYneopLIEaUSIqd0XIG", "toon": ""},
+  "loki": {"naam": "Dex", "voice_id": "SpRzmdV0YTgetjcWNbpH", "toon": "[mischievously]"},
+  "loki-vermomd": {"naam": "Ariël", "voice_id": "3fjjbhBA9yI42Aoj0o18", "toon": ""},
+  "hodr": {"naam": "Robin", "voice_id": "Pk1wM1jtot5sJaptlRWQ", "toon": "[softly]"},
+  "hermod": {"naam": "Tom", "voice_id": "rN2gFSK0c2RP1mgdpt69", "toon": ""},
+  "hel": {"naam": "Julia", "voice_id": "T1uvaoKN7LLhSt9tmJUv", "toon": "[coldly]"},
+  "zieneres": {"naam": "Johanna", "voice_id": "F6nGuJbivpy6qJE45XFS", "toon": "[raspy]"},
+  "modgud": {"naam": "Daantje", "voice_id": "5pgkLSuItdAOUCjok3EW", "toon": ""}
+ }
+}
