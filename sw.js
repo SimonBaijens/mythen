@@ -1,6 +1,6 @@
 // Netwerk eerst (zodat een nieuw verhaal meteen zichtbaar is), met de cache als terugval voor offline lezen.
-const CACHE = "mythen-v4";
-const SCHIL = ["./", "index.html", "styles.css?v=3", "app.js?v=4", "verhaal.css?v=4", "luister.js?v=1", "manifest.webmanifest", "data/verhalen.json", "data/figuren.json", "data/pantheons.json"];
+const CACHE = "mythen-v5";
+const SCHIL = ["./", "index.html", "styles.css?v=3", "app.js?v=4", "verhaal.css?v=5", "luister.js?v=1", "manifest.webmanifest", "data/verhalen.json", "data/figuren.json", "data/pantheons.json"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SCHIL)).then(() => self.skipWaiting()));

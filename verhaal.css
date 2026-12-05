@@ -58,3 +58,5 @@ body.luistert { padding-bottom: 90px; }
 body.luistert article [data-t] { cursor: pointer; }
 article .nu { background: color-mix(in srgb, var(--goud) 13%, transparent); border-radius: 6px;
   box-shadow: 0 0 0 6px color-mix(in srgb, var(--goud) 13%, transparent); transition: background .4s; }
+/* Wat de goden en andere figuren zelf zeggen: in het goud van de koppen. */
+.citaat { color: var(--goud); }

@@ -288,6 +288,27 @@ def blokken(lijf: str) -> list:
     return uit
 
 
+def citaten_html(tekst: str) -> str:
+    """Wat een figuur zegt (citaten met een {spreker} ervoor) krijgt een eigen kleur, net als de koppen."""
+    m = SPREKER.match(tekst)
+    standaard = m[1] if m else None
+    if not standaard and not SPREKER.search(tekst):
+        return inline(tekst)
+    if standaard and not CITAAT.search(tekst):
+        return f'<span class="citaat" data-spreker="{standaard}">{inline(SPREKER.sub("", tekst))}</span>'
+    uit, pos, spreker = [], 0, standaard
+    for c in CITAAT.finditer(tekst):
+        voor = tekst[pos:c.start()]
+        tags = SPREKER.findall(voor)
+        spreker = tags[-1] if tags else spreker
+        if spreker:
+            uit.append(inline(SPREKER.sub("", voor)))
+            uit.append(f'<span class="citaat" data-spreker="{spreker}">{inline(c[0])}</span>')
+            pos = c.end()
+    uit.append(inline(SPREKER.sub("", tekst[pos:])))
+    return "".join(uit)
+
+
 def markdown(lijf: str, alle: dict, pad_terug: str, tijden: dict = None) -> str:
     tijden = tijden or {}
     uit = []
@@ -298,7 +319,8 @@ def markdown(lijf: str, alle: dict, pad_terug: str, tijden: dict = None) -> str:
         elif soort == "ul":
             uit.append("<ul>" + "".join(f"<li>{inline(SPREKER.sub('', x))}</li>" for x in inhoud) + "</ul>")
         else:
-            uit.append(f"<{soort}{t}>{inline(SPREKER.sub('', inhoud))}</{soort}>")
+            tekst = citaten_html(inhoud) if soort == "p" else inline(SPREKER.sub('', inhoud))
+            uit.append(f"<{soort}{t}>{tekst}</{soort}>")
     return "\n".join(x for x in uit if x)
 
 
@@ -327,7 +349,7 @@ PAGINA = """<!doctype html>
 <meta property="og:description" content="{samenvatting}">
 {og_beeld}
 <meta name="theme-color" content="#171310">
-<link rel="stylesheet" href="../verhaal.css?v=4">
+<link rel="stylesheet" href="../verhaal.css?v=5">
 </head>
 <body>
 <nav class="terug"><a href="../">← Alle mythen</a>{luisterknop}</nav>
