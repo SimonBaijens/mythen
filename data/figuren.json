@@ -278,5 +278,47 @@
     "titel": "De dappere, bode van de goden",
     "beschrijving": "Een zoon van Odin, die negen nachten op Sleipnir naar het dodenrijk reed om zijn broer Baldr terug te halen.",
     "prompt": "Hermod the Bold, Norse messenger god: a brave, swift young warrior with windswept dark blond hair and a short beard made of rushing wind, a dark travelling cloak streaming behind him, a Viking-age mail shirt and helmet without horns, a spear, the reins of an eight-legged grey horse in one hand. Determined, brave, travel-worn expression."
+  },
+  "begtse": {
+    "naam": "Begtse",
+    "mythologie": "Mongools",
+    "titel": "Het Verborgen Pantser, god van de oorlog",
+    "beschrijving": "Geboren uit een ei van koraal, samen met zijn zus. De rode oorlogsgod en beschermer van de paarden, die in Mongolië ook Jamsran heet. Hij wilde de derde dalai lama tegenhouden, maar werd een beschermer van het boeddhisme.",
+    "prompt": "Begtse, the red war god of Mongolian and Tibetan myth: a broad, short, immensely strong god whose skin is made of polished deep red coral and ruby with fine branching coral growing along his shoulders and brows, three glaring golden eyes, the third upright in his forehead, flaming orange-yellow eyebrows and beard that flicker like real fire, small copper fangs, a gleaming copper helmet with a small banner and a copper scale-armor coat half hidden under a wide-sleeved red silk robe, a staff of red coral in the crook of his arm and a copper sword with a scorpion-shaped hilt, faint purple flames around him. Fierce and terrifying, but with a hint of something thoughtful and forgotten in his eyes."
+  },
+  "dongmarma": {
+    "naam": "Dongmarma",
+    "mythologie": "Mongools",
+    "titel": "Die met het rode gezicht, zus van Begtse",
+    "beschrijving": "Ze kwam uit het tweede ei, met een blauw lichaam, tanden van schelp, wenkbrauwen van turkoois en haar van vuur. Ze rijdt op een zwarte beer. Broer en zus heten samen Chamsring.",
+    "prompt": "Dongmarma, fierce sister of the war god Begtse in Mongolian and Tibetan myth: a wild, proud warrior goddess with a bright red face and neck and dark blue arms and shoulders the color of rain clouds with drifting cloud texture, hair made of living flames tied up in a topknot with a white conch shell, eyebrows of inlaid turquoise stone, small sharp teeth of white shell, large golden earrings, a necklace of agate and lapis lazuli, fully dressed in a dark leather and fur steppe-warrior coat with copper plates, holding a copper knife, the big head of a black bear beside her shoulder. Fierce, sharp, mocking but loyal expression."
+  },
+  "altan-khan": {
+    "naam": "Altan Khan",
+    "mythologie": "Mongools",
+    "titel": "Heerser van de Tümed-Mongolen",
+    "beschrijving": "De machtigste khan van zijn tijd (1508-1582), nazaat van Chinggis Khan. Hij zag een witte man in de hemel toen hij zijn zieke voeten in een geslacht paard stak, en nodigde later Sonam Gyatso uit. Hij gaf hem de titel Dalai Lama.",
+    "prompt": "Altan Khan, a sixteenth-century Mongol ruler, a mortal human: a weathered, powerful man of nearly seventy with a broad Mongolian face tanned by wind, deep lines, a thin grey moustache and beard, grey braids behind his ears, a fur-trimmed golden-brown Mongol hat with a small jewel, a heavy dark blue silk deel robe with gold embroidery and a wolf-fur collar, a string of wooden prayer beads wound around his scarred hand. Tired, proud, secretly afraid, looking slightly upward as if searching the sky."
+  },
+  "sonam-gyatso": {
+    "naam": "Sonam Gyatso",
+    "mythologie": "Mongools",
+    "titel": "De monnik op het bruine paard, de derde dalai lama",
+    "beschrijving": "Een Tibetaanse lama (1543-1588), vereerd als de menselijke gedaante van Avalokiteshvara. Hij reisde in 1577 naar de Mongolen en was de eerste die de titel Dalai Lama kreeg: de lama als een oceaan.",
+    "prompt": "Sonam Gyatso, a sixteenth-century Tibetan Buddhist monk, a mortal human: a calm man in his mid-thirties with a kind, open Tibetan face, shaved head, dust of a long journey on his cheeks, dark red woollen monk's robes with a yellow under-robe and a travelling cloak, prayer beads in one hand, the other hand resting on the neck of a simple brown horse whose head is beside him, a very faint soft white glow around him like light reflected from snow. Gentle, amused, completely unafraid, a small warm smile."
+  },
+  "setsen": {
+    "naam": "Setsen",
+    "mythologie": "Mongools",
+    "titel": "Prins van de Ordos, de man van de mooie woorden",
+    "beschrijving": "Khutuktai Setsen, achterneef van Altan Khan. Hij stelde voor om Sonam Gyatso uit te nodigen, en hield de toespraak over de zee van bloed die in melk verandert. Zijn achterkleinzoon schreef de kroniek.",
+    "prompt": "Setsen, a sixteenth-century Mongol prince of the Ordos, a mortal human: an elegant, intelligent man in his late thirties with a fine-boned Mongolian face, a neat black moustache and small beard, long black braids, a red and blue silk deel robe with cloud patterns and a fur-trimmed hat with a peacock feather, a rolled-up scroll tucked in his silver belt, one hand raised as if speaking to a great crowd. Eloquent, warm, hopeful expression."
+  },
+  "avalokiteshvara": {
+    "naam": "Avalokiteshvara",
+    "mythologie": "Mongools",
+    "titel": "De Heer die Neerkijkt, bodhisattva van het medelijden",
+    "beschrijving": "Hij zwoer niet te rusten zolang er nog één wezen verdriet heeft. De Mongolen noemen hem Chongsjim. Hij verschijnt wit en met vier armen, en zijn gebed is om mani padme hum.",
+    "prompt": "Avalokiteshvara, the four-armed bodhisattva of compassion of Tibetan and Mongolian Buddhism: a serene, graceful, youthful being whose whole body is made of soft white moonlight and fresh snow, gently luminous, with exactly four arms: two hands pressed together at the heart around a small glowing blue jewel, one raised hand holding a string of clear crystal beads, one raised hand holding a white lotus flower, long black hair partly tied up under a delicate golden crown with five points, flowing silk scarves that dissolve into mist, petals of pale lotus growing along the shoulders. Infinite kindness, half-closed gentle eyes looking down at the viewer."
   }
 }

@@ -4306,5 +4306,549 @@
     ]
    }
   ]
+ },
+ "Mongools": {
+  "kop": "Onder de Eeuwige Blauwe Hemel",
+  "intro": "De Mongolen hadden geen boek met een stamboom van de goden. Boven alles was er de hemel, Tengri, en daaronder leefden geesten in elke berg en elke rivier. Later kwamen uit Tibet de boeddha's en hun woeste beschermers erbij, en de oude en de nieuwe goden gingen door elkaar lopen. De enige echte stamboom is die van de mensen: van een wolf en een hinde tot Chinggis Khan.",
+  "personen": {
+   "tengri": {
+    "naam": "Tengri",
+    "titel": "De Eeuwige Blauwe Hemel",
+    "element": "lucht",
+    "beschrijving": "De hemel zelf, de hoogste macht van de steppe. Hij heeft geen gezicht en geen gestalte. De khans regeerden 'door de kracht van de Eeuwige Hemel'. Daarnaast bestaan er ook vele afzonderlijke tengri's, hemelgoden."
+   },
+   "khormusta": {
+    "naam": "Khormusta",
+    "titel": "Aanvoerder van de hemelgoden",
+    "element": "storm",
+    "beschrijving": "De leider van de goede hemelgoden. Bij de Boerjaten heet hij Khan Khurmas en staat hij aan het hoofd van de vijfenvijftig tengri's van het westen. Zijn naam gaat terug op de Perzische god Ahura Mazda. Zijn middelste zoon werd de held Geser."
+   },
+   "atai-ulaan": {
+    "naam": "Atai Ulaan",
+    "titel": "Aanvoerder van de tengri's van het oosten",
+    "element": "oorlog",
+    "beschrijving": "In het Boerjatische heldendicht leidt hij de vierenveertig tengri's van het oosten in de oorlog tegen Khan Khurmas. Zijn ziel zat verstopt in de kleine teen van zijn rechtervoet, en zo werd hij verslagen."
+   },
+   "manzan-gurme": {
+    "naam": "Manzan Gurme",
+    "titel": "De grootmoeder in de hemel",
+    "element": "wijsheid",
+    "beschrijving": "De wijze oude moeder van de hemelgoden. Zij vertelde de kleine Geser waar de ziel van Atai Ulaan verstopt zat, en zij merkte als eerste dat de mensen op aarde ziek waren."
+   },
+   "geser": {
+    "naam": "Geser",
+    "titel": "De held die uit de hemel kwam",
+    "element": "licht",
+    "beschrijving": "De middelste zoon van Khormusta. Hij daalde af om de aarde van ziekte en monsters te bevrijden, en werd er geboren als een lelijk kind dat een held bleek. Zijn heldendicht wordt van Tibet tot het Baikalmeer gezongen. In een Mongoolse versie geeft hij Begtse een pak slaag."
+   },
+   "etugen": {
+    "naam": "Etügen",
+    "titel": "Moeder Aarde",
+    "element": "aarde",
+    "beschrijving": "De godin van de aarde, de bruine moeder. Zij geeft gras, vee en kinderen. De hemel is de vader van alles wat leeft, en zij is de moeder."
+   },
+   "onggod": {
+    "naam": "De onggod",
+    "titel": "Voorvadergeesten van de sjamanen",
+    "element": "duister",
+    "groep": true,
+    "teken": "O",
+    "beschrijving": "De geesten van voorouders en sjamanen, die in kleine poppen van vilt of hout konden wonen. De sjamaan riep ze op met zijn trommel. In de kroniek worden ze, met koppen van kamelen, paarden, katten en wolven, voor Sonam Gyatso geleid."
+   },
+   "erlik": {
+    "naam": "Erlik",
+    "titel": "Heer van de doden",
+    "element": "dood",
+    "beschrijving": "De heerser van de onderwereld, die over de doden oordeelt. De boeddhisten herkenden in hem Yama, en zo werd ook hij een beschermer van de leer: Erlik Nomun Khan, Erlik de koning van de wet."
+   },
+   "koperlok": {
+    "naam": "Koperlok",
+    "titel": "Demon van de knekelvelden",
+    "element": "vuur",
+    "beschrijving": "De vader van Begtse, een yaksha met haar van koper. In het Tibetaans heet hij Zangkyi Ralpachen."
+   },
+   "bloedlok": {
+    "naam": "Bloedlok",
+    "titel": "Demonin van de knekelvelden",
+    "element": "dood",
+    "beschrijving": "De moeder van Begtse en Dongmarma. In het Tibetaans heet ze Trakgi Ralpachen. Toen haar eigen eieren haar bedreigden, riep ze de goden om hulp."
+   },
+   "tsiu-marpo": {
+    "naam": "Tsiu Marpo",
+    "titel": "De rode geest van Samye",
+    "element": "oorlog",
+    "beschrijving": "Een rode rotsgeest, beschermer van het oudste klooster van Tibet. Begtse geldt als zijn vader."
+   },
+   "srogdag": {
+    "naam": "De rode veldheer",
+    "titel": "Heer van het leven, op een wolf",
+    "element": "oorlog",
+    "beschrijving": "De rechterhand van Begtse. Hij draagt een maliënkolder, zwaait met een rode lans en rijdt op een wolf. In het Mongools heet hij Amitan-u Edzen."
+   },
+   "acht-zwaarden": {
+    "naam": "De acht zwaardvechters",
+    "titel": "Het gevolg van Begtse",
+    "element": "oorlog",
+    "groep": true,
+    "teken": "Z",
+    "aantal": 8,
+    "beschrijving": "Acht rode krijgers met koperen zwaarden, één voor elke windrichting. In de tsam-dans kwamen ze samen met Begtse op."
+   },
+   "mahakala": {
+    "naam": "Mahakala",
+    "titel": "De Grote Zwarte",
+    "element": "duister",
+    "beschrijving": "De machtigste van de beschermers, zwart als de nacht. In de kroniek biedt hij Sonam Gyatso al bij de Rode Rivier zijn bescherming aan."
+   },
+   "hayagriva": {
+    "naam": "Hayagriva",
+    "titel": "De god met de paardennek",
+    "element": "oorlog",
+    "beschrijving": "Een rode god met paardenhoofdjes in zijn haar, die hinniken om demonen te verjagen. De Mongolen zien hem als beschermer van de paarden. Daardoor wordt hij soms met Begtse verward."
+   },
+   "palden-lhamo": {
+    "naam": "Palden Lhamo",
+    "titel": "De enige godin van de acht",
+    "element": "maan",
+    "beschrijving": "Ze rijdt op een muildier over een zee van bloed. De Mongolen noemen haar Okin Tengri, de Maagdelijke Hemelgodin. Samen met Begtse beschermt ze de dalai lama's."
+   },
+   "tsangpa": {
+    "naam": "Tsangpa",
+    "titel": "De witte, op een wit paard",
+    "element": "licht",
+    "beschrijving": "De Tibetaanse vorm van de Indiase scheppingsgod Brahma: een witte krijger op een wit paard."
+   },
+   "kubera": {
+    "naam": "Kubera",
+    "titel": "Heer van de rijkdom",
+    "element": "aarde",
+    "beschrijving": "De god van de schatten en de bewaker van het noorden."
+   },
+   "yamantaka": {
+    "naam": "Yamantaka",
+    "titel": "De overwinnaar van de dood",
+    "element": "vuur",
+    "beschrijving": "Een blauwe god met de kop van een stier en heel veel armen. Hij versloeg de Dood zelf."
+   },
+   "borte-chino": {
+    "naam": "Börte Chino",
+    "titel": "De blauwgrijze wolf",
+    "element": "maan",
+    "beschrijving": "Geboren met een bestemming van de hemel. Met zijn vrouw, de hinde, stak hij het water over en ging wonen bij de berg Burkhan Khaldun. Met hem begint de Geheime Geschiedenis van de Mongolen."
+   },
+   "gua-maral": {
+    "naam": "Gua Maral",
+    "titel": "De mooie hinde",
+    "element": "bos",
+    "beschrijving": "De vrouw van de wolf. Haar naam betekent letterlijk 'mooie hinde'. Samen zijn ze de voorouders van alle Mongolen."
+   },
+   "dobun-mergen": {
+    "naam": "Dobun Mergen",
+    "titel": "De goede boogschutter",
+    "element": "bos",
+    "beschrijving": "Nazaat van de wolf en de hinde, elf generaties later. Zijn broer zag Alan Gua als eerste aankomen, in de verte op een wagen, en zei dat hij met haar moest trouwen."
+   },
+   "alan-gua": {
+    "naam": "Alan Gua",
+    "titel": "De moeder van de vijf pijlen",
+    "element": "liefde",
+    "beschrijving": "Ze gaf haar vijf zonen elk een pijl, en die braken ze makkelijk. Toen gaf ze hun vijf pijlen samengebonden, en niemand kreeg ze stuk. Zo leerde ze hun bij elkaar te blijven."
+   },
+   "man-van-licht": {
+    "naam": "De man van licht",
+    "titel": "De bezoeker door het rookgat",
+    "element": "licht",
+    "beschrijving": "Na de dood van Dobun Mergen kwam er elke nacht een stralende man door het rookgat van de tent van Alan Gua. Hij streek over haar buik, en zijn licht drong in haar. Bij het ochtendlicht kroop hij weg als een gele hond."
+   },
+   "belgunutei": {
+    "naam": "Belgünütei",
+    "titel": "Zoon van Dobun Mergen",
+    "element": "aarde",
+    "beschrijving": "Een van de twee oudste zonen van Alan Gua. Met zijn broer vroeg hij zich fluisterend af wie de vader van de andere drie was."
+   },
+   "begunutei": {
+    "naam": "Begünütei",
+    "titel": "Zoon van Dobun Mergen",
+    "element": "aarde",
+    "beschrijving": "Een van de twee oudste zonen van Alan Gua. Hun gefluister was de reden voor de les van de vijf pijlen."
+   },
+   "bukha-khatagi": {
+    "naam": "Bukha Khatagi",
+    "titel": "Zoon van het licht",
+    "element": "lucht",
+    "beschrijving": "Een van de drie zonen die Alan Gua kreeg van de man van licht. Stamvader van de Khatagin."
+   },
+   "bukhatu-salji": {
+    "naam": "Bukhatu Salji",
+    "titel": "Zoon van het licht",
+    "element": "lucht",
+    "beschrijving": "Een van de drie zonen van de man van licht. Stamvader van de Saljiut."
+   },
+   "bodonchar": {
+    "naam": "Bodonchar",
+    "titel": "De dwaas die een stam begon",
+    "element": "licht",
+    "beschrijving": "De jongste zoon van Alan Gua. Zijn broers vonden hem dom en gaven hem geen deel van de erfenis. Hij reed weg op een schurftig paard, ving een valk, en werd de stamvader van de Borjigin, de familie van Chinggis Khan."
+   },
+   "yesugei": {
+    "naam": "Yesügei",
+    "titel": "Vader van Temüjin",
+    "element": "oorlog",
+    "beschrijving": "Een leider van de Mongolen. Hij roofde Hö'elün van haar bruidegom en maakte haar zijn vrouw. Hij werd vergiftigd toen Temüjin nog een kind was."
+   },
+   "hoelun": {
+    "naam": "Hö'elün",
+    "titel": "Moeder van Temüjin",
+    "element": "liefde",
+    "beschrijving": "Nadat haar man vergiftigd was en de stam haar had achtergelaten, hield ze haar kinderen in leven met wilde bessen en wortels. Ook zij vertelde haar zonen over de vijf pijlen."
+   },
+   "chinggis-khan": {
+    "naam": "Chinggis Khan",
+    "titel": "Temüjin, heerser van de Mongolen",
+    "element": "storm",
+    "beschrijving": "Geboren met een bloedstolsel in zijn vuist, zo groot als een knokkelbeentje. Hij verenigde de stammen en werd in 1206 khan. Na zijn dood werd hij zelf als beschermgeest vereerd."
+   },
+   "khasar": {
+    "naam": "Khasar",
+    "titel": "De boogschutter",
+    "element": "oorlog",
+    "beschrijving": "Broer van Chinggis Khan, beroemd om zijn kracht en zijn boog."
+   },
+   "khachiun": {
+    "naam": "Khachiun",
+    "titel": "Broer van Chinggis Khan",
+    "element": "aarde",
+    "beschrijving": "De derde zoon van Yesügei en Hö'elün."
+   },
+   "temuge": {
+    "naam": "Temüge",
+    "titel": "De jongste zoon",
+    "element": "vuur",
+    "beschrijving": "De jongste broer van Chinggis Khan. Bij de Mongolen is de jongste zoon de hoeder van de haard."
+   },
+   "temulun": {
+    "naam": "Temülün",
+    "titel": "De zus",
+    "element": "maan",
+    "beschrijving": "Het enige meisje, de jongste van de kinderen van Yesügei en Hö'elün."
+   },
+   "kublai-khan": {
+    "naam": "Kublai Khan",
+    "titel": "Kleinzoon van Chinggis, keizer van China",
+    "element": "wijsheid",
+    "beschrijving": "Hij had een Tibetaanse leermeester, de lama Phagpa. Volgens de kroniek waren Altan Khan en Sonam Gyatso in een vorig leven Kublai en Phagpa, en was hun ontmoeting dus een weerzien."
+   }
+  },
+  "weergaven": [
+   {
+    "soort": "werelden",
+    "titel": "Hemel, beschermers, steppe en onderwereld",
+    "intro": "De wereld heeft drie verdiepingen: de hemel boven, de aarde in het midden en het rijk van de doden beneden. De berg van Begtse en de andere beschermers horen bij de boeddhistische laag, die er later bij kwam.",
+    "zones": [
+     {
+      "naam": "De hemel",
+      "sub": "tengri",
+      "toon": "hemel",
+      "tekst": "De blauwe hemel is zelf een god. Er wonen ook vele afzonderlijke tengri's, vaak negenennegentig: volgens de Boerjaten vijfenvijftig goede in het westen en vierenveertig kwade in het oosten.",
+      "bewoners": [
+       "tengri",
+       "khormusta",
+       "manzan-gurme",
+       "atai-ulaan"
+      ]
+     },
+     {
+      "naam": "De koperen berg",
+      "sub": "de burcht van Begtse",
+      "toon": "heuvel",
+      "tekst": "Een vierkante rode berg van koper, midden in een meer van bloed van mensen en paarden. Boven op de top staat een burcht. Hier woont Begtse met zijn zus en zijn gevolg.",
+      "bewoners": [
+       "begtse",
+       "dongmarma",
+       "srogdag",
+       "acht-zwaarden"
+      ]
+     },
+     {
+      "naam": "De steppe",
+      "sub": "het land van de mensen",
+      "toon": "aarde",
+      "tekst": "Het land van gras, paarden en vilten tenten. Elke heuvel, bron en rivier heeft een eigen geest. Hier daalde Geser neer uit de hemel, en hier reed Sonam Gyatso op zijn bruine paard naar het Blauwe Meer.",
+      "bewoners": [
+       "etugen",
+       "geser",
+       "onggod",
+       "altan-khan",
+       "setsen",
+       "sonam-gyatso",
+       "avalokiteshvara"
+      ]
+     },
+     {
+      "naam": "De onderwereld",
+      "sub": "het rijk van Erlik",
+      "toon": "onderwereld",
+      "tekst": "Erlik woont achter ijzeren muren. In zijn boekrollen staat wat iedereen goed en fout heeft gedaan, en daarover oordeelt hij.",
+      "bewoners": [
+       "erlik"
+      ]
+     }
+    ]
+   },
+   {
+    "soort": "stamboom",
+    "titel": "Geboren uit twee eieren",
+    "intro": "De familie van Begtse, volgens de Tibetaanse legende. Broer en zus heten samen Chamsring, en daar komt zijn Mongoolse naam Jamsran vandaan.",
+    "start": "begtse",
+    "plaats": {
+     "koperlok": [
+      0,
+      0
+     ],
+     "bloedlok": [
+      1,
+      0
+     ],
+     "begtse": [
+      0,
+      1
+     ],
+     "dongmarma": [
+      1,
+      1
+     ],
+     "tsiu-marpo": [
+      0,
+      2
+     ]
+    },
+    "gezinnen": [
+     {
+      "ouders": [
+       "koperlok",
+       "bloedlok"
+      ],
+      "kinderen": [
+       "begtse",
+       "dongmarma"
+      ]
+     },
+     {
+      "ouders": [
+       "begtse"
+      ],
+      "kinderen": [
+       "tsiu-marpo"
+      ]
+     }
+    ]
+   },
+   {
+    "soort": "stamboom",
+    "titel": "Van de wolf en de hinde tot Altan Khan",
+    "intro": "Tot en met Chinggis Khan volgt deze stamboom de Geheime Geschiedenis van de Mongolen (dertiende eeuw), sterk ingekort. De laatste twee rijen zijn latere geschiedenis. Tussen de rijen zitten soms vele generaties; dat staat er dan bij.",
+    "start": "alan-gua",
+    "plaats": {
+     "borte-chino": [
+      3,
+      0
+     ],
+     "gua-maral": [
+      4,
+      0
+     ],
+     "dobun-mergen": [
+      3,
+      1
+     ],
+     "alan-gua": [
+      4,
+      1
+     ],
+     "man-van-licht": [
+      5,
+      1
+     ],
+     "belgunutei": [
+      2,
+      2
+     ],
+     "begunutei": [
+      3,
+      2
+     ],
+     "bukha-khatagi": [
+      4,
+      2
+     ],
+     "bukhatu-salji": [
+      5,
+      2
+     ],
+     "bodonchar": [
+      6,
+      2
+     ],
+     "yesugei": [
+      6,
+      3
+     ],
+     "hoelun": [
+      7,
+      3
+     ],
+     "chinggis-khan": [
+      4.5,
+      4
+     ],
+     "khasar": [
+      5.5,
+      4
+     ],
+     "khachiun": [
+      6.5,
+      4
+     ],
+     "temuge": [
+      7.5,
+      4
+     ],
+     "temulun": [
+      8.5,
+      4
+     ],
+     "kublai-khan": [
+      4.5,
+      5
+     ],
+     "altan-khan": [
+      4,
+      6
+     ],
+     "setsen": [
+      5,
+      6
+     ]
+    },
+    "gezinnen": [
+     {
+      "ouders": [
+       "borte-chino",
+       "gua-maral"
+      ],
+      "kinderen": [
+       "dobun-mergen"
+      ],
+      "label": "elf generaties later"
+     },
+     {
+      "ouders": [
+       "dobun-mergen",
+       "alan-gua"
+      ],
+      "kinderen": [
+       "belgunutei",
+       "begunutei"
+      ]
+     },
+     {
+      "ouders": [
+       "alan-gua",
+       "man-van-licht"
+      ],
+      "kinderen": [
+       "bukha-khatagi",
+       "bukhatu-salji",
+       "bodonchar"
+      ]
+     },
+     {
+      "ouders": [
+       "bodonchar"
+      ],
+      "kinderen": [
+       "yesugei"
+      ],
+      "label": "vele generaties later"
+     },
+     {
+      "ouders": [
+       "yesugei",
+       "hoelun"
+      ],
+      "kinderen": [
+       "chinggis-khan",
+       "khasar",
+       "khachiun",
+       "temuge",
+       "temulun"
+      ]
+     },
+     {
+      "ouders": [
+       "chinggis-khan"
+      ],
+      "kinderen": [
+       "kublai-khan"
+      ],
+      "label": "kleinzoon"
+     },
+     {
+      "ouders": [
+       "kublai-khan"
+      ],
+      "kinderen": [
+       "altan-khan",
+       "setsen"
+      ],
+      "label": "verre nazaat"
+     }
+    ]
+   },
+   {
+    "soort": "hof",
+    "titel": "De Acht Verschrikkelijken",
+    "intro": "De acht beschermers van de leer. Ze zien er woest uit om kwade geesten bang te maken, niet de mensen.",
+    "midden": {
+     "id": "avalokiteshvara",
+     "domein": "medelijden"
+    },
+    "kring": [
+     {
+      "id": "palden-lhamo",
+      "domein": "de dalai lama's"
+     },
+     {
+      "id": "tsangpa",
+      "domein": "schepping"
+     },
+     {
+      "id": "begtse",
+      "domein": "oorlog en paarden"
+     },
+     {
+      "id": "erlik",
+      "domein": "de doden"
+     },
+     {
+      "id": "kubera",
+      "domein": "rijkdom"
+     },
+     {
+      "id": "hayagriva",
+      "domein": "demonen verjagen"
+     },
+     {
+      "id": "mahakala",
+      "domein": "bescherming"
+     },
+     {
+      "id": "yamantaka",
+      "domein": "sterker dan de dood"
+     }
+    ],
+    "noot": "De lijst van acht volgt Alice Getty; andere lijsten noemen soms andere namen. In het midden staat hier Avalokiteshvara, omdat zij waken over wat hij leert."
+   }
+  ]
  }
 }
