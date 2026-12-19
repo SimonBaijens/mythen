@@ -320,5 +320,33 @@
     "titel": "De Heer die Neerkijkt, bodhisattva van het medelijden",
     "beschrijving": "Hij zwoer niet te rusten zolang er nog één wezen verdriet heeft. De Mongolen noemen hem Chongsjim. Hij verschijnt wit en met vier armen, en zijn gebed is om mani padme hum.",
     "prompt": "Avalokiteshvara, the four-armed bodhisattva of compassion of Tibetan and Mongolian Buddhism: a serene, graceful, youthful being whose whole body is made of soft white moonlight and fresh snow, gently luminous, with exactly four arms: two hands pressed together at the heart around a small glowing blue jewel, one raised hand holding a string of clear crystal beads, one raised hand holding a white lotus flower, long black hair partly tied up under a delicate golden crown with five points, flowing silk scarves that dissolve into mist, petals of pale lotus growing along the shoulders. Infinite kindness, half-closed gentle eyes looking down at the viewer."
+  },
+  "sekhmet": {
+    "naam": "Sekhmet",
+    "mythologie": "Egyptisch",
+    "titel": "De Machtige, leeuwin van de zon",
+    "beschrijving": "Het woeste gezicht van het Oog van Ra. Ze moest de mensen straffen en wilde niet meer ophouden, tot ze zevenduizend kruiken rood bier dronk. Haar adem is de hete woestijnwind. Ze stuurt ziektes, maar haar priesters waren ook genezers.",
+    "prompt": "Sekhmet, ancient Egyptian lioness goddess of war, plague and healing, the burning Eye of the sun: a tall, regal, terrifying goddess. A woman's stern, beautiful face with grey-green skin like the river Nile and a faint lion-like nose, glowing red-gold eyes, looks out from the wide open jaws of a golden lioness head that she wears like a royal headdress; the rim of the jaws is dark red with small ivory teeth, and the headdress fans out behind in bands of gold and turquoise with a small glowing sun disk on top. Around her neck a great ruff of long golden spikes and feathers stands out like a lion's mane and like the rays of the sun, the tips burning with real sunfire. Very long heavy black braided locks with red, white and turquoise beads fall over her shoulders. Shoulder guards of layered golden feathers, long strips of turquoise and gold on a dark green linen dress, a blood-red carnelian amulet on her chest, golden bracers and dark claws. Hot desert wind and glowing sand swirl around her. Proud, dangerous, burning expression."
+  },
+  "nun": {
+    "naam": "Nun",
+    "mythologie": "Egyptisch",
+    "titel": "Het oerwater, de oudste van allemaal",
+    "beschrijving": "Het donkere, eindeloze water dat er al was voordat er iets anders bestond. Op de eerste ochtend kwam Ra uit hem op. Als de goden geen raad weten, vragen ze het aan hem.",
+    "prompt": "Nun, ancient Egyptian god of the primeval waters that existed before creation: an immensely old, calm, gentle giant whose body is made of deep dark blue-black water with slow currents and faint glimmers of light inside, a long beard and hair that are flowing water and dripping river weed, lotus buds and papyrus stalks growing from his shoulders, small drops falling from him, deep glowing pale-green eyes without pupils, a simple broad collar of wet blue faience and river shells. Ancient, wise, fathomless, kind expression."
+  },
+  "tia": {
+    "naam": "Tia",
+    "mythologie": "Egyptisch",
+    "titel": "Het meisje dat de gerst maalt",
+    "beschrijving": "Een dienstmeisje van dertien uit de brouwerij van On. Ze hielp mee om het rode bier te maken, en ze bracht Sekhmet de laatste kruik. Ze is voor dit verhaal bedacht; in de oude tekst hebben de meisjes geen naam.",
+    "prompt": "Tia, an ordinary thirteen-year-old servant girl from ancient Egypt who works in a temple brewery: a normal human child with warm brown skin, dark brown eyes, shoulder-length black hair in many small plain braids tied back with a strip of linen, a simple modest undyed linen dress with short sleeves covering her shoulders, barley dust on her arms and a smear of red ochre on her cheek and hands, holding a big simple clay beer jar against her chest with both arms. Tired, brave, a little afraid, with traces of tears."
+  },
+  "nut": {
+    "naam": "Nut",
+    "mythologie": "Egyptisch",
+    "titel": "Godin van de hemel, de hemelkoe",
+    "beschrijving": "De hemel zelf, vol sterren. Soms buigt ze zich als een vrouw over de aarde, en soms is ze een reusachtige koe die de zon op haar rug omhoog droeg. Elke avond slikt ze de zon in en elke ochtend baart ze hem weer. Moeder van Osiris, Isis, Seth en Nephthys.",
+    "prompt": "Nut, ancient Egyptian goddess of the sky, at the moment she becomes the heavenly cow: a gentle, immense goddess whose skin is the deep blue night sky full of softly shining golden stars and the pale band of the Milky Way, a kind woman's face with soft cow ears and long curved pale golden cow horns, long dark hair that fades into night clouds and stardust, and behind her shoulders the huge faint outline of a dark blue cow with a belly full of stars; a broad collar of gold, lapis and small moons. Surprised, tender, patient expression."
   }
 }

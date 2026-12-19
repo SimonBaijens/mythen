@@ -2154,7 +2154,7 @@
  },
  "Egyptisch": {
   "kop": "De zon, de Negen en de troon van Osiris",
-  "intro": "De goden van Heliopolis vormen één familie van vijf generaties, van de zon tot de koning. Daarnaast de drie delen van Egypte en het hof dat tachtig jaar over de troon ruziede.",
+  "intro": "De goden van Heliopolis vormen één familie van vijf generaties, van de zon tot de koning. Daarnaast de drie delen van Egypte en het hof dat tachtig jaar over de troon ruziede. En de kring van godinnen die samen het Oog van de zon zijn.",
   "personen": {
    "shu": {
     "naam": "Shu",
@@ -2173,12 +2173,6 @@
     "titel": "God van de aarde",
     "element": "aarde",
     "beschrijving": "De aarde zelf, liggend onder de hemel, groen van het gewas dat uit zijn lichaam groeit. Hij was de eerste koning van Egypte; daarna gaf hij de troon aan zijn zoon Osiris."
-   },
-   "nut": {
-    "naam": "Nut",
-    "titel": "Godin van de hemel",
-    "element": "lucht",
-    "beschrijving": "De hemel, als een vrouw die zich over de aarde buigt, vol sterren. Elke avond slikt ze de zon in en elke ochtend baart ze hem weer. Moeder van Osiris, Isis, Seth en Nephthys."
    },
    "osiris": {
     "naam": "Osiris",
@@ -2234,6 +2228,30 @@
     "titel": "De schepper-ambachtsman van Memphis",
     "element": "aarde",
     "beschrijving": "God van de ambachtslieden, die de wereld schiep door haar te bedenken en uit te spreken. Osiris herinnerde de goden eraan dat Ptah alle sterren en mensen naar het Westen stuurt."
+   },
+   "bastet": {
+    "naam": "Bastet",
+    "titel": "De kat, godin van huis en feest",
+    "element": "licht",
+    "beschrijving": "Ooit was ze ook een leeuwin, en later werd ze steeds meer een kat. Ze beschermt het huis. Op haar feest in Bubastis werd volgens de Griek Herodotus meer wijn gedronken dan in de hele rest van het jaar."
+   },
+   "mut": {
+    "naam": "Mut",
+    "titel": "Moeder en koningin van Thebe",
+    "element": "licht",
+    "beschrijving": "De vrouw van Amon, met een tempel in Karnak aan een meer in de vorm van een maansikkel. Ook zij kon een leeuwin zijn. In haar tempel stonden honderden beelden van Sekhmet, en daar werd het feest met het rode bier gevierd."
+   },
+   "wadjet": {
+    "naam": "Wadjet",
+    "titel": "De cobra op het voorhoofd van de koning",
+    "element": "vuur",
+    "beschrijving": "De beschermgodin van het noorden van Egypte. Als cobra zit ze op de kroon van de farao en spuwt ze vuur naar zijn vijanden."
+   },
+   "nekhbet": {
+    "naam": "Nekhbet",
+    "titel": "De gier van het zuiden",
+    "element": "lucht",
+    "beschrijving": "De beschermgodin van het zuiden van Egypte, met de brede vleugels van een gier. Samen met Wadjet waakt ze over de koning."
    }
   },
   "weergaven": [
@@ -2286,6 +2304,10 @@
      "horus": [
       0.5,
       4
+     ],
+     "sekhmet": [
+      4.5,
+      1
      ]
     },
     "gezinnen": [
@@ -2305,9 +2327,11 @@
        "ra"
       ],
       "kinderen": [
-       "hathor"
+       "hathor",
+       "sekhmet"
       ],
-      "label": "het oog van Ra"
+      "label": "het oog van Ra",
+      "uitleg": "Hathor en Sekhmet zijn twee gezichten van hetzelfde Oog: de zon die laat groeien en de zon die verbrandt."
      },
      {
       "ouders": [
@@ -2384,7 +2408,8 @@
        "ptah",
        "onuris",
        "banebdjedet",
-       "nemty"
+       "nemty",
+       "sekhmet"
       ]
      },
      {
@@ -2406,6 +2431,15 @@
        "osiris",
        "anubis",
        "apep"
+      ]
+     },
+     {
+      "naam": "Nun",
+      "sub": "het oerwater",
+      "toon": "diepte",
+      "tekst": "Onder en rondom alles ligt het donkere water waar de wereld uit opkwam. Ra werd er geboren, en als het ooit afloopt, gaat alles er weer in terug.",
+      "bewoners": [
+       "nun"
       ]
      }
     ]
@@ -2453,6 +2487,46 @@
      }
     ],
     "noot": "In de rechtszaak zitten er ook andere goden bij, zoals Thoth, Onuris en Banebdjedet. Het woord 'de Negen' werd een naam voor de hele raad van goden, ook als het er meer waren."
+   },
+   {
+    "soort": "hof",
+    "titel": "De Ogen van Ra",
+    "intro": "Het Oog van de zon kon bij hem weggaan en zelf rondlopen, als zijn dochter. Veel godinnen kregen die rol. Kalm brengen ze muziek, water en leven. Boos zijn ze een leeuwin of een cobra.",
+    "midden": {
+     "id": "ra",
+     "domein": "de zon"
+    },
+    "kring": [
+     {
+      "id": "hathor",
+      "domein": "liefde, muziek en bier"
+     },
+     {
+      "id": "sekhmet",
+      "domein": "oorlog, ziekte en genezing"
+     },
+     {
+      "id": "bastet",
+      "domein": "het huis en het feest"
+     },
+     {
+      "id": "tefnut",
+      "domein": "de verre godin die terugkwam"
+     },
+     {
+      "id": "mut",
+      "domein": "moeder van Thebe"
+     },
+     {
+      "id": "wadjet",
+      "domein": "de cobra op de kroon"
+     },
+     {
+      "id": "nekhbet",
+      "domein": "de gier van het zuiden"
+     }
+    ],
+    "noot": "De Egyptenaren vonden het geen probleem dat al deze godinnen tegelijk het Oog waren. Ze konden in elkaar overgaan, net als Hathor in Sekhmet."
    }
   ]
  },

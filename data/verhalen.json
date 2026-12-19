@@ -1,5 +1,25 @@
 [
  {
+  "slug": "de-nacht-van-het-rode-bier",
+  "titel": "De nacht van het rode bier",
+  "ondertitel": "Hoe zevenduizend kruiken de mensen redden van de leeuwin Sekhmet",
+  "mythologie": "Egyptisch",
+  "datum": "2026-12-19",
+  "samenvatting": "De zon is oud geworden, en de mensen lachen hem uit. Daarom stuurt hij zijn Oog op hen af, zijn eigen dochter. Ze gaat als Hathor en ze komt terug als Sekhmet, de leeuwin, en ze wil niet meer ophouden. In één nacht moeten zevenduizend kruiken bier worden gebrouwen, zo rood als bloed. Uit het Boek van de Hemelkoe, dat op de wanden van de koningsgraven staat.",
+  "leestijd": 21,
+  "luistertijd": 0,
+  "beeld": "beelden/scenes/de-nacht-van-het-rode-bier.jpg",
+  "figuren": [
+   "sekhmet",
+   "hathor",
+   "ra",
+   "nun",
+   "thoth",
+   "tia",
+   "nut"
+  ]
+ },
+ {
   "slug": "de-belofte-van-begtse",
   "titel": "De belofte van Begtse",
   "ondertitel": "Hoe de rode oorlogsgod van de steppe werd verslagen door een spoor van hoefafdrukken",
