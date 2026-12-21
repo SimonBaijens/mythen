@@ -1,5 +1,23 @@
 [
  {
+  "slug": "rietwand-luister",
+  "titel": "Rietwand, luister",
+  "ondertitel": "Hoe Enki de mensen redde van de grote vloed, zonder zijn eed te breken",
+  "mythologie": "Sumerisch",
+  "datum": "2026-12-21",
+  "samenvatting": "Eerst deden de goden zelf het zware werk, tot de jonge goden hun schoppen in brand staken. Toen werden de mensen gemaakt, van klei. Maar de mensen maakten lawaai, en Enlil, de koning van de goden, kon niet meer slapen. Drie keer probeerde hij hen kleiner te maken, en drie keer hielp Enki hen. De vierde keer liet Enlil hem zweren dat hij niets zou zeggen. Naar het Babylonische verhaal van Atrahasis, het oudste zondvloedverhaal dat we kennen.",
+  "leestijd": 23,
+  "luistertijd": 0,
+  "beeld": "beelden/scenes/rietwand-luister.jpg",
+  "figuren": [
+   "enki",
+   "enlil",
+   "ninhursag",
+   "atrahasis",
+   "ninda"
+  ]
+ },
+ {
   "slug": "de-nacht-van-het-rode-bier",
   "titel": "De nacht van het rode bier",
   "ondertitel": "Hoe zevenduizend kruiken de mensen redden van de leeuwin Sekhmet",

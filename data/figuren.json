@@ -185,8 +185,8 @@
     "naam": "Enki",
     "mythologie": "Sumerisch",
     "titel": "God van het zoete water en de wijsheid",
-    "beschrijving": "Heer van de Abzu, het zoete water onder de aarde, in zijn stad Eridu. De slimste van de goden, die de toverspreuken kent en het kruid en het water van het leven. Bij de Babyloniërs heette hij Ea.",
-    "prompt": "Enki, Sumerian god of fresh water, wisdom and magic: a wise old god with a long curled beard made of flowing river water, two streams of fresh water with small leaping fish pouring from his shoulders, skin like wet riverbank clay, a horned Sumerian crown with reeds, a flounced robe of reeds and water, kind clever eyes glowing aquamarine, holding a small vessel overflowing with water. Thoughtful, kindly, cunning expression."
+    "beschrijving": "Heer van de Abzu, het zoete water onder de aarde, in zijn stad Eridu. De slimste van de goden, die de toverspreuken kent en samen met Ninhursag de mensen maakte. Toen de goden een vloed stuurden, waarschuwde hij Atrahasis via een rieten muur. Hij lijkt een jongen, maar is ouder dan de rivieren. Bij de Babyloniërs heette hij Ea.",
+    "prompt": "Enki, Sumerian god of fresh water, wisdom and magic, who looks like a slender boy of about thirteen but is older than the rivers: an ageless, calm, otherworldly young god. His hairless head, face, neck, shoulders and arms are covered in fine overlapping fish scales in deep teal and sea-green that shimmer wetly like river water, with flowing stripes of warm tan human skin showing through across his cheeks, forehead and chest. Two long, gently curved, ridged ivory horns like those of a wild ibex rise from his scaled head, their bases carved with fine Sumerian patterns. Clear pale aquamarine-blue eyes, very old and wise in a young face. A leather cord necklace with a polished blood-red carnelian pendant on his bare chest, and a Sumerian skirt of long fleece tufts. Thin streams of glowing fresh water flow from his shoulders and curl around him, with tiny silver fish swimming in them. He holds a tall reed staff whose top curls like a shepherd's crook. Calm, curious, quietly cunning expression with the hint of a smile."
   },
   "dumuzi": {
     "naam": "Dumuzi",
@@ -348,5 +348,33 @@
     "titel": "Godin van de hemel, de hemelkoe",
     "beschrijving": "De hemel zelf, vol sterren. Soms buigt ze zich als een vrouw over de aarde, en soms is ze een reusachtige koe die de zon op haar rug omhoog droeg. Elke avond slikt ze de zon in en elke ochtend baart ze hem weer. Moeder van Osiris, Isis, Seth en Nephthys.",
     "prompt": "Nut, ancient Egyptian goddess of the sky, at the moment she becomes the heavenly cow: a gentle, immense goddess whose skin is the deep blue night sky full of softly shining golden stars and the pale band of the Milky Way, a kind woman's face with soft cow ears and long curved pale golden cow horns, long dark hair that fades into night clouds and stardust, and behind her shoulders the huge faint outline of a dark blue cow with a belly full of stars; a broad collar of gold, lapis and small moons. Surprised, tender, patient expression."
+  },
+  "enlil": {
+    "naam": "Enlil",
+    "mythologie": "Sumerisch",
+    "titel": "Heer van de wind, koning van de goden",
+    "beschrijving": "Zoon van An en Ki. Hij scheidde de hemel van de aarde en bepaalt de lotsbestemmingen; zijn huis was het Ekur in Nippur. Het lawaai van de mensen hield hem uit zijn slaap, dus stuurde hij ziekte, droogte, honger en ten slotte de vloed. Toen Ninshubur om hulp vroeg voor Inanna, werd hij boos en weigerde.",
+    "prompt": "Enlil, Sumerian god of wind and air and king of the gods: a tall, stern, kingly god of middle age with a long, squared black beard arranged in neat horizontal rows of tight curls, through which a constant wind seems to blow, with wisps of grey storm cloud and drifting dust coming out of it; long black hair gathered in a heavy knot; a tall Sumerian crown of four stacked pairs of curved bull horns; heavy-lidded, tired, sleepless eyes glowing pale storm-grey with dark shadows beneath them; a fringed royal wool cloak over one shoulder that billows in a wind that isn't there; a heavy stone mace in his hand. Proud, weary, irritable and stern expression, but not evil."
+  },
+  "ninhursag": {
+    "naam": "Ninhursag",
+    "mythologie": "Sumerisch",
+    "titel": "Vrouwe van de bergen, vroedvrouw van de goden",
+    "beschrijving": "De moedergodin van de berghellingen, de wilde dieren en de geboorte, ook Nintu en Mami genoemd. Samen met Enki maakte ze de mensen van klei. Om de vloed huilde ze het hardst, en ze draagt een ketting van blauwe vliegen om het nooit te vergeten. In het verhaal van het paradijs Dilmun vervloekte ze Enki en genas ze hem daarna weer.",
+    "prompt": "Ninhursag, Sumerian mother goddess, midwife of the gods and lady of the mountain slopes: a strong, broad-shouldered, motherly goddess in her prime with warm brown skin; her forearms and hands are made of wet reddish river clay, still soft and marked with fingerprints; long dark hair in thick braids woven with ears of barley and small mountain flowers; on her brow a golden headdress with a horseshoe-shaped omega symbol; around her neck a necklace of large flies carved from deep blue lapis lazuli set in gold; a pleated Sumerian robe the color of mountain earth over one shoulder. Kind, wise, strong and sorrowful expression, with traces of tears on her cheeks."
+  },
+  "atrahasis": {
+    "naam": "Atrahasis",
+    "mythologie": "Sumerisch",
+    "titel": "De heel wijze, die de vloed overleefde",
+    "beschrijving": "Een oude man uit Shuruppak, wiens oor openstond voor zijn god Enki. Hij bouwde de boot en redde de dieren en zijn familie. Daarna gaven de goden hem het eeuwige leven. In de Sumerische versie heet hij Ziusudra, in het Gilgamesj-epos Utnapishtim.",
+    "prompt": "Atrahasis, the wise old man of the Babylonian flood story: an ordinary mortal human, a very old, thin Sumerian farmer from the city of Shuruppak, with deeply lined sun-browned skin, a long white beard and white hair under a simple wool headband, kind, tired, watery dark eyes that look as if they are listening to something far away; a simple fringed undyed wool robe over one shoulder; holding a small round loaf of bread in both hands as an offering; traces of black bitumen on his fingers. Humble, thoughtful, worried and gentle expression."
+  },
+  "ninda": {
+    "naam": "Ninda",
+    "mythologie": "Sumerisch",
+    "titel": "De kleindochter van Atrahasis",
+    "beschrijving": "Een meisje uit Shuruppak, wier naam 'brood' betekent. Ze bracht de broden naar de deur van Namtar en Ishkur, droeg de pek voor de boot en zag wie er 's nachts tegen de muur fluisterde. Ze is voor dit verhaal bedacht; in de oude tekst staat alleen dat de kinderen de pek droegen.",
+    "prompt": "Ninda, an ordinary nine-year-old girl from ancient Sumer: a normal human child with warm brown skin, big dark watchful eyes, thick black hair in one long braid that is half coming loose, a simple modest undyed wool dress with sleeves covering her shoulders; sticky black bitumen smeared on her hands and on one cheek; holding a small clay oil lamp with a tiny flame. Curious, serious and brave expression, as if she is keeping a secret."
   }
 }
