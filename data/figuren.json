@@ -376,5 +376,40 @@
     "titel": "De kleindochter van Atrahasis",
     "beschrijving": "Een meisje uit Shuruppak, wier naam 'brood' betekent. Ze bracht de broden naar de deur van Namtar en Ishkur, droeg de pek voor de boot en zag wie er 's nachts tegen de muur fluisterde. Ze is voor dit verhaal bedacht; in de oude tekst staat alleen dat de kinderen de pek droegen.",
     "prompt": "Ninda, an ordinary nine-year-old girl from ancient Sumer: a normal human child with warm brown skin, big dark watchful eyes, thick black hair in one long braid that is half coming loose, a simple modest undyed wool dress with sleeves covering her shoulders; sticky black bitumen smeared on her hands and on one cheek; holding a small clay oil lamp with a tiny flame. Curious, serious and brave expression, as if she is keeping a secret."
+  },
+  "yeil": {
+    "naam": "Raaf",
+    "mythologie": "Tlingit",
+    "titel": "Yéil, de dief van het daglicht",
+    "beschrijving": "Soms vogel, soms man, meestal iets ertussenin. Hij werd geboren uit een gloeiende steen, en daarna nog een keer uit een naald van een hemlockspar. Slim, nieuwsgierig en altijd hongerig. Hij gaf de wereld de sterren, de maan, het daglicht en de rivieren, en hij had ze allemaal gestolen. In die tijd was hij nog wit.",
+    "prompt": "Yéil, the Raven of Tlingit myth in the time before he turned black: a lean, clever trickster being, half man and half raven, entirely snow-white: a human face with a sharp, humorous expression, warm brown skin that turns into pure white glossy raven feathers along the cheekbones, neck, shoulders and arms, long tousled white feather-hair, a cloak that is really two folded white raven wings, patches of smooth dark grey beach stone showing through the skin at his throat and chest because he was born from a stone; very bright round eyes that shimmer green, blue and violet like the sheen on a feather, faint golden daylight glowing between his fingers. A simple cedar-bark cord around his neck. Sly, curious, hungry, with something tender underneath. Fantasy character inspired by the Indigenous Northwest Coast, respectful and dignified, no copied clan crests."
+  },
+  "naas-shaki-yeil": {
+    "naam": "Naas-sháki Yéil",
+    "mythologie": "Tlingit",
+    "titel": "De Raaf aan het Begin van de Nass",
+    "beschrijving": "De oude maker van de eerste wezens, die niemand ooit te zien kreeg. In zijn huis, dat eigenlijk een stuk van de wereld was, bewaarde hij de sterren, de maan en het daglicht. Hij wenste een kleinkind dat het licht de wereld in zou brengen, en gaf hem het laatste wat hij had. De mensen noemden hem Mijn Maker, of de Onzichtbare Rijke Man.",
+    "prompt": "Naas-sháki Yéil, the ancient creator and grandfather of Tlingit myth, Raven-at-the-head-of-the-Nass: a very old, tall, dignified Indigenous Northwest Coast elder whose body is partly made of the land itself: deep-lined brown skin with the grain of old red cedar wood, long silver-white hair flowing like a mountain river over his shoulders with a few dark raven feathers in it, small green ferns and moss growing at his collarbones, faint tiny stars glimmering in the shadows of his hair, warm dark brown eyes with a point of golden light. He wears a heavy robe of woven cedar bark and white mountain-goat wool with a simple fringe, and a plain copper neck ring. Gentle, wise, tired, loving and a little sad. Fantasy character inspired by the Indigenous Northwest Coast, respectful and dignified, no copied clan crests."
+  },
+  "dochter-van-de-nass": {
+    "naam": "De dochter",
+    "mythologie": "Tlingit",
+    "titel": "Dochter van de Nass, moeder van Raaf",
+    "beschrijving": "De enige dochter van Naas-sháki Yéil. Hoe ze heette, en wat voor wezen ze was, wist zelfs de beste verteller niet. Ze dronk een beker water met een naald erin, en bracht zo Raaf ter wereld, op een bed van mos.",
+    "prompt": "The Daughter at the head of the Nass River in Tlingit myth, a mysterious young woman of whom nobody knows what kind of being she is: an Indigenous Northwest Coast young woman with warm brown skin and a calm, open face, long black hair that turns into clear flowing spring water at the ends with green hemlock needles floating in it, a soft glimmer of water under the skin of her cheeks and hands, tiny drops like beads on her shoulders, dark eyes with reflections of a fire in them. She wears a modest robe of soft woven cedar bark trimmed with brown marten fur, covering her shoulders, and holds a small carved wooden cup of water in both hands. Quiet, curious, gentle, slightly amused. Fantasy character inspired by the Indigenous Northwest Coast, respectful and dignified, no copied clan crests."
+  },
+  "weet-alles": {
+    "naam": "Hij-die-Alles-Weet",
+    "mythologie": "Tlingit",
+    "titel": "De bediende die alles weet wat er gebeurt",
+    "beschrijving": "Een van de twee stokoude mannen in het huis aan het begin van de Nass. Hij weet alles, maar zegt het alleen als je het vraagt. Hij zag aan de ogen van het kind wie het was. Na Naas-sháki Yéil baden de mensen het liefst tot hem.",
+    "prompt": "He-Who-Knows-Everything-That-Happens, an ancient servant spirit in Tlingit myth: a small, stooped, immensely old Indigenous Northwest Coast man whose body is partly made of grey driftwood and pale river mist: a deeply wrinkled brown face with the pattern of driftwood grain, thin white hair and wisps of beard that drift away as fog, large, calm, pale silver eyes like still water that seem to reflect faraway places, small barnacles and grey lichen on his shoulders. He wears a simple worn cedar-bark cape and leans with both hands on a plain driftwood staff. Discreet, patient, a hint of a secret smile. Fantasy character inspired by the Indigenous Northwest Coast, respectful and dignified, no copied clan crests."
+  },
+  "reiger": {
+    "naam": "Reiger",
+    "mythologie": "Tlingit",
+    "titel": "De eerste die werd gemaakt, lang en wijs",
+    "beschrijving": "Het eerste wezen dat Naas-sháki Yéil maakte. Hij gaf de moeder van Raaf de raad om een gloeiende steen door te slikken. Daarna diende hij samen met Raaf in het huis van hun maker.",
+    "prompt": "Heron, the first being ever created in Tlingit myth, a very tall and very wise man who is half great blue heron: a long, narrow, thoughtful older face with warm brown skin, blue-grey feathers along the temples and down a long slender neck, a black feather plume sweeping back from the brow into long grey hair, shoulders and cloak made of layered slate-blue heron feathers dripping with water, reeds and thin mist growing around him, calm golden-yellow eyes. Patient, serene, faintly amused. Fantasy character inspired by the Indigenous Northwest Coast, respectful and dignified, no copied clan crests."
   }
 }

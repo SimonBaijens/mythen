@@ -5021,5 +5021,387 @@
     "noot": "De lijst van acht volgt Alice Getty; andere lijsten noemen soms andere namen. In het midden staat hier Avalokiteshvara, omdat zij waken over wat hij leert."
    }
   ]
+ },
+ "Tlingit": {
+  "kop": "De wereld die Raaf bij elkaar stal",
+  "intro": "De Tlingit wonen aan de kust van Zuidoost-Alaska, tussen de zee en de bergen. Ze hadden geen godenhof met een koning. Er was een verre maker die niemand zag, en er was Raaf, die overal zijn snavel in stak. En in elk dier, elke klip en elke wind zat iemand die je kon horen. Deze kaart volgt vooral de verhalen die in 1904 in Sitka en Wrangell zijn opgeschreven.",
+  "personen": {
+   "moeder-van-raaf": {
+    "naam": "De eerste moeder",
+    "titel": "Zij slikte een gloeiende steen",
+    "element": "vuur",
+    "beschrijving": "Al haar kinderen stierven jong, tot Reiger haar de raad gaf een gladde steen gloeiend te maken en door te slikken. Zo werd Raaf voor de eerste keer geboren. Volgens sommigen was zij de zus van Naas-sháki Yéil."
+   },
+   "ziet-aankomen": {
+    "naam": "Hij-die-Ellende-Ziet-Aankomen",
+    "titel": "De bediende die alle problemen voorziet",
+    "element": "duister",
+    "beschrijving": "De andere oude man in het huis aan het begin van de Nass. Hij keek in elke beker water voordat de dochter ervan dronk."
+   },
+   "stormvogel": {
+    "naam": "Stormvogel",
+    "titel": "Bewaker van het zoete water",
+    "element": "water",
+    "beschrijving": "Een van de eerste wezens. Hij sliep naast zijn bron, met een deksel erop, zodat niemand eruit kon drinken. Raaf stal het water met een smerige list. Stormvogel had ook een hoed waar mist uit kwam, en daarmee won hij een ruzie over wie van hen het oudst was."
+   },
+   "getijdenvrouw": {
+    "naam": "De vrouw van de getijden",
+    "titel": "Zij laat de zee zakken en stijgen",
+    "element": "maan",
+    "beschrijving": "Een oude vrouw die in een klip woonde en over eb en vloed ging. Raaf plaagde haar met de stekels van zee-egels tot ze beloofde de zee voortaan elke dag te laten zakken. Sindsdien kun je op het strand eten zoeken."
+   },
+   "oude-vrouw-onderaan": {
+    "naam": "Oude-Vrouw-Onderaan",
+    "titel": "Zij past op de paal onder de wereld",
+    "element": "aarde",
+    "beschrijving": "Ze zit onder de aarde en zorgt voor de paal waar alles op rust. Als ze honger heeft, beeft de aarde. Dan gooiden de mensen vet in het vuur, en dat kwam bij haar terecht."
+   },
+   "bever": {
+    "naam": "Bever",
+    "titel": "Zijn poot draagt de wereld",
+    "element": "aarde",
+    "beschrijving": "Raaf probeerde van alles als paal onder de aarde. Ten slotte nam hij het bot uit de voorpoot van een bever, en dat was stevig genoeg."
+   },
+   "nerts": {
+    "naam": "Nerts",
+    "titel": "De bediende van Raaf",
+    "element": "bos",
+    "beschrijving": "Hij rende voor Raaf naar buiten om te kijken hoe ver de zee al gezakt was. Als dank kreeg hij zee-egels als eten, voor altijd."
+   },
+   "havik": {
+    "naam": "Havik",
+    "titel": "Hij haalde het vuur",
+    "element": "vuur",
+    "beschrijving": "Raaf zag ver op zee een vuur en bond een stuk harshout aan de snavel van een havik. Die vloog erheen en bracht het brandend terug. Raaf stopte het vuur in de steen en in het hout van de rode ceder, en daar haal je het nog steeds uit."
+   },
+   "gonakadeit": {
+    "naam": "Gonakadeit",
+    "titel": "De rijke uit de zee",
+    "element": "water",
+    "beschrijving": "Een machtig wezen dat onder een klip in zee woont, met een huis vol schatten. Wie hem ziet, krijgt geluk en rijkdom."
+   },
+   "orkavolk": {
+    "naam": "Het orkavolk",
+    "titel": "Mensen onder de golven",
+    "element": "water",
+    "groep": true,
+    "teken": "O",
+    "beschrijving": "Raaf ging onder de zee kijken en ontdekte dat de dieren daar in huizen wonen en op mensen lijken. De orka's aten er zeehondenvlees en vet, en Gonakadeit was hun hoofd."
+   },
+   "landotters": {
+    "naam": "De landotters",
+    "titel": "Kushtaka, redders en rovers",
+    "element": "duister",
+    "groep": true,
+    "teken": "L",
+    "beschrijving": "Als er een kano omslaat, halen de landotters de drenkelingen op en maken ze tot een van hen. Wie door zijn familie werd teruggehaald, kon sjamaan worden."
+   },
+   "noordenwind": {
+    "naam": "Noordenwind",
+    "titel": "De trotse, vol ijspegels",
+    "element": "ijs",
+    "beschrijving": "Hij woonde in een klip aan de monding van de Taku, en hij glinsterde van top tot teen. De Tlingit zeiden nooit iets lelijks over hem, hoe lang hij ook waaide."
+   },
+   "dochter-noordenwind": {
+    "naam": "Dochter van Noordenwind",
+    "titel": "De mooie in kleren van rijp",
+    "element": "ijs",
+    "beschrijving": "Haar kleren fonkelden en rinkelden als belletjes. Ze waren van ijspegels en rijp."
+   },
+   "oostenwind": {
+    "naam": "Oostenwind",
+    "titel": "De wind van wolken en dooi",
+    "element": "storm",
+    "beschrijving": "De wind die wolken en zacht weer brengt. Zijn dochter erfde zijn kracht."
+   },
+   "dochter-oostenwind": {
+    "naam": "Dochter van Oostenwind",
+    "titel": "De jaloerse eerste vrouw",
+    "element": "storm",
+    "beschrijving": "Toen haar man een tweede vrouw meebracht, liet ze het bewolkt en warm worden. De mooie kleren van haar rivale smolten weg."
+   },
+   "man-van-de-winden": {
+    "naam": "De man met twee vrouwen",
+    "titel": "Hij trouwde de ene wind en toen de andere",
+    "element": "lucht",
+    "beschrijving": "Een man van hoge familie. Eerst trouwde hij met de dochter van Oostenwind, en daarna haalde hij de dochter van Noordenwind uit het noorden."
+   },
+   "westenwind": {
+    "naam": "Westenwind",
+    "titel": "De zachte wind die Raaf maakte",
+    "element": "lucht",
+    "beschrijving": "Raaf zei tegen haar: jij zult de dochter van mijn zoon zijn. Hoe hard je ook waait, je zult niemand kwaad doen."
+   },
+   "donders": {
+    "naam": "De Donders",
+    "titel": "Vier broers met vleugels",
+    "element": "storm",
+    "groep": true,
+    "aantal": 4,
+    "teken": "D",
+    "beschrijving": "Vier broers maakten vleugels van gele ceder om hun zus van een steile klip te halen, waar een reusachtige slak haar vasthield. Daarna gingen ze niet meer naar huis. Als ze hun vleugels bewegen, dondert het, en als ze knipperen, bliksemt het."
+   },
+   "zon-tlingit": {
+    "naam": "De zon",
+    "titel": "Het laatste uit de kisten",
+    "element": "zon",
+    "beschrijving": "De zon vloog de hemel in toen Raaf de kist met daglicht helemaal opendeed."
+   },
+   "maan-tlingit": {
+    "naam": "De maan",
+    "titel": "Zij kwam door het rookgat",
+    "element": "maan",
+    "beschrijving": "Bij een maansverduistering dachten de mensen dat de maan zich arm en eenzaam voelde. Dan hielden ze hun mooiste spullen omhoog, dansten en riepen haar terug."
+   },
+   "sterren-tlingit": {
+    "naam": "De sterren",
+    "titel": "Uit de eerste kist",
+    "element": "licht",
+    "groep": true,
+    "teken": "✶",
+    "beschrijving": "Ze vlogen door het rookgat naar buiten en gingen allemaal op hun eigen plek staan, zoals je ze nu nog ziet."
+   },
+   "zeehondenmensen": {
+    "naam": "De mensen die dieren werden",
+    "titel": "Zeehonden, beren en marters",
+    "element": "bos",
+    "groep": true,
+    "teken": "M",
+    "beschrijving": "Toen het daglicht kwam, vluchtten veel mensen het water of het bos in. Ze werden de dieren waarvan ze de vellen droegen."
+   }
+  },
+  "weergaven": [
+   {
+    "soort": "werelden",
+    "titel": "Van het rookgat tot de paal onder de aarde",
+    "intro": "Het huis van Naas-sháki Yéil leek een gewoon huis, maar was eigenlijk een stuk van de wereld. Wat door het rookgat vloog, staat nu aan de hemel.",
+    "zones": [
+     {
+      "naam": "De hemel",
+      "sub": "wat uit de kisten kwam",
+      "toon": "nacht",
+      "tekst": "Eerst was hier niets. Raaf liet de sterren, de maan en het daglicht los. Later gingen ook de Donders er wonen.",
+      "bewoners": [
+       "sterren-tlingit",
+       "maan-tlingit",
+       "zon-tlingit",
+       "donders"
+      ]
+     },
+     {
+      "naam": "Het huis aan het begin van de Nass",
+      "sub": "acht treden rond een vuur",
+      "toon": "licht",
+      "tekst": "Hier woonde de maker die niemand zag, met zijn dochter en twee stokoude bedienden.",
+      "bewoners": [
+       "naas-shaki-yeil",
+       "dochter-van-de-nass",
+       "weet-alles",
+       "ziet-aankomen"
+      ]
+     },
+     {
+      "naam": "De kust en het bos",
+      "sub": "het land van Raaf en de mensen",
+      "toon": "bos",
+      "tekst": "Lange zeearmen, regen en hoge bomen. De dieren zijn hier niet zo anders dan mensen: onder hun vel zijn ze dat ook.",
+      "bewoners": [
+       "yeil",
+       "reiger",
+       "moeder-van-raaf",
+       "stormvogel",
+       "nerts",
+       "havik",
+       "zeehondenmensen",
+       "landotters"
+      ]
+     },
+     {
+      "naam": "De klippen en de bergen",
+      "sub": "waar de winden wonen",
+      "toon": "ijs",
+      "tekst": "In elke grote klip woonde een geest. Op een berg bouwde Raaf een huis voor de noordenwind, met ijs langs de randen.",
+      "bewoners": [
+       "noordenwind",
+       "westenwind",
+       "oostenwind",
+       "getijdenvrouw"
+      ]
+     },
+     {
+      "naam": "Onder de zee",
+      "sub": "huizen onder de golven",
+      "toon": "zee",
+      "tekst": "Raaf ging er op bezoek en werd overal goed ontvangen. De heilbotten, de orka's en de andere zeedieren hebben er hun eigen huizen en hun eigen hoofden.",
+      "bewoners": [
+       "gonakadeit",
+       "orkavolk"
+      ]
+     },
+     {
+      "naam": "Onder de aarde",
+      "sub": "de paal",
+      "toon": "diepte",
+      "tekst": "De wereld staat op het bot van een bever, en een oude vrouw past erop.",
+      "bewoners": [
+       "oude-vrouw-onderaan",
+       "bever"
+      ]
+     }
+    ]
+   },
+   {
+    "soort": "stamboom",
+    "titel": "Raaf, twee keer geboren",
+    "intro": "Eerst kwam Raaf uit een steen, en daarna, omdat hij het licht wilde hebben, uit een naald van een hemlockspar. Zo werd hij de kleinzoon van zijn eigen maker.",
+    "start": "yeil",
+    "plaats": {
+     "naas-shaki-yeil": [
+      2,
+      0
+     ],
+     "moeder-van-raaf": [
+      0,
+      1
+     ],
+     "dochter-van-de-nass": [
+      2,
+      1
+     ],
+     "yeil": [
+      1,
+      2
+     ]
+    },
+    "gezinnen": [
+     {
+      "ouders": [
+       "naas-shaki-yeil"
+      ],
+      "kinderen": [
+       "dochter-van-de-nass"
+      ]
+     },
+     {
+      "ouders": [
+       "moeder-van-raaf"
+      ],
+      "kinderen": [
+       "yeil"
+      ],
+      "label": "eerst uit een steen"
+     },
+     {
+      "ouders": [
+       "dochter-van-de-nass"
+      ],
+      "kinderen": [
+       "yeil"
+      ],
+      "label": "later uit een naald"
+     }
+    ]
+   },
+   {
+    "soort": "stamboom",
+    "titel": "De dochters van de winden",
+    "intro": "Een kort verhaal uit Wrangell over een man met twee vrouwen, en over dooi.",
+    "start": "man-van-de-winden",
+    "plaats": {
+     "oostenwind": [
+      0,
+      0
+     ],
+     "noordenwind": [
+      2,
+      0
+     ],
+     "dochter-oostenwind": [
+      0,
+      1
+     ],
+     "man-van-de-winden": [
+      1,
+      1
+     ],
+     "dochter-noordenwind": [
+      2,
+      1
+     ]
+    },
+    "gezinnen": [
+     {
+      "ouders": [
+       "oostenwind"
+      ],
+      "kinderen": [
+       "dochter-oostenwind"
+      ]
+     },
+     {
+      "ouders": [
+       "noordenwind"
+      ],
+      "kinderen": [
+       "dochter-noordenwind"
+      ]
+     }
+    ],
+    "huwelijken": [
+     [
+      "dochter-oostenwind",
+      "man-van-de-winden"
+     ],
+     [
+      "man-van-de-winden",
+      "dochter-noordenwind"
+     ]
+    ]
+   },
+   {
+    "soort": "hof",
+    "titel": "Wat Raaf bij wie haalde",
+    "intro": "Raaf regeerde nergens. Hij ging bij iedereen langs, en na zijn bezoek was de wereld een beetje meer af.",
+    "midden": {
+     "id": "yeil",
+     "domein": "dief en gever"
+    },
+    "kring": [
+     {
+      "id": "naas-shaki-yeil",
+      "domein": "sterren, maan en daglicht"
+     },
+     {
+      "id": "stormvogel",
+      "domein": "zoet water en rivieren"
+     },
+     {
+      "id": "getijdenvrouw",
+      "domein": "eb en vloed"
+     },
+     {
+      "id": "havik",
+      "domein": "vuur"
+     },
+     {
+      "id": "bever",
+      "domein": "de paal onder de aarde"
+     },
+     {
+      "id": "gonakadeit",
+      "domein": "bezoek onder de zee"
+     },
+     {
+      "id": "noordenwind",
+      "domein": "de winterwind"
+     },
+     {
+      "id": "landotters",
+      "domein": "redders van drenkelingen"
+     }
+    ],
+    "noot": "Er zijn nog veel meer verhalen over Raaf. De verhalen verschillen per dorp en per familie, en veel ervan hebben een eigenaar die erover mag beslissen."
+   }
+  ]
  }
 }
